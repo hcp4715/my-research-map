@@ -1,289 +1,1185 @@
-# Your papers. Replace this example (a made-up scholar, made-up papers) with your own.
-#
-# name:   your name as it appears in author lists; it is shown in bold on the cards
-# title:  the page heading (optional)
-# intro:  one line under the heading (optional; **word** makes a word bold)
-#
-# Each paper:
-#   key       a short unique id, used in themes.yaml (e.g. placeholder2024nonresponse)
-#   title     the full title (in quotes if it contains a colon)
-#   handle    optional: a short label shown when you point at the dot (for long titles)
-#   authors   a list of names
-#   year      a year, or a word such as "forthcoming"
-#   status    published (filled dot) or working (hollow dot); default published
-#   posted    optional, for a published paper: the year it first came out as a working paper. The
-#             timeline then shows that year too when you point at the paper
-#   venue     the journal or "Working paper"
-#   url       where the paper lives (a PDF, a journal page, SSRN, arXiv ...)
-#   summary   optional: one sentence shown on the card instead of the abstract
-#   abstract  the abstract; its words decide which papers are linked
-#   image     optional: a picture for the card, e.g. images/placeholder2024nonresponse.png
-
-name: Alex Placeholder
-title: "Fictional example: Alex Placeholder's research map"
-intro: "A **MADE-UP** scholar with **MADE-UP** papers, coauthors and journals, to show what the map looks like."
+# Chuan-Peng Hu's research papers for the research map.
+name: Chuan-Peng Hu
+title: "Chuan-Peng Hu's research map"
 
 papers:
-
-  # --- Survey methods ---------------------------------------------------------------------------
-
-  - key: placeholder2026satisficing
-    title: "Speeders and Straightliners: Detecting Satisficing in Online Panels"
-    handle: Detecting Satisficing in Online Panels
-    authors: [Alex Placeholder, A. Coauthor]
-    year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026satisficing
-    abstract: >
-      Respondents in online panels often answer quickly and pick the same option down a grid. We
-      compare six ways to flag such satisficing respondents using response times, grid patterns and
-      attention checks across four online panels. Simple response-time cutoffs flag many careful
-      respondents, while a combined score recovers known low-effort answers best. Dropping flagged
-      respondents changes few substantive estimates but shrinks their variance.
-
-  - key: placeholder2025weighting
-    title: Weighting Online Panels to Election Benchmarks
-    authors: [Alex Placeholder, B. Coauthor]
-    year: 2025
-    posted: 2022
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2025weighting
-    abstract: >
-      Online panels are cheap but their respondents differ from the population. We test whether
-      weighting online panels on past vote and turnout, in addition to demographics, brings survey
-      estimates closer to official election results. Weighting on past vote removes about half of the
-      remaining error in vote-share estimates, but it does little for questions unrelated to politics.
-
-  - key: placeholder2024nonresponse
-    title: "Who Answers? Nonresponse Bias in Telephone and Online Surveys"
-    handle: Nonresponse Bias in Phone and Online Surveys
-    authors: [Alex Placeholder, C. Coauthor, D. Coauthor]
-    year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024nonresponse
-    abstract: >
-      Falling response rates raise the worry that people who answer surveys differ from those who do
-      not. Linking a telephone survey and an online survey to a voter file, we measure nonresponse bias
-      directly. Respondents in both modes are more likely to have voted and to be interested in
-      politics; weighting on demographics removes little of this nonresponse bias.
-
-  - key: placeholder2023list
-    title: "Asking About Sensitive Topics: A Validation Study of List Experiments"
-    authors: [Alex Placeholder, E. Coauthor]
-    year: 2023
-    posted: 2020
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2023list
-    abstract: >
-      List experiments let respondents report sensitive behavior without revealing their own answer.
-      We validate list experiments against official records of a sensitive behavior and find that they
-      reduce underreporting but add noise. We give guidance on design: the number of control items,
-      their correlation, and the sample size needed for useful estimates.
-
-  - key: placeholder2021mode
-    title: Mode Effects in Mixed-Mode Surveys
-    authors: [C. Coauthor, Alex Placeholder]
-    year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021mode
-    abstract: >
-      Many surveys now combine telephone, online and mail modes. Randomly assigning respondents to
-      modes, we separate mode effects on answers from differences in who responds in each mode. Mode
-      effects are large for sensitive questions and small for factual ones; online respondents give
-      fewer socially desirable answers.
-
-  - key: placeholder2019attention
-    title: Attention Checks and Data Quality in Online Surveys
-    authors: [Alex Placeholder]
-    year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019attention
-    abstract: >
-      Attention checks are a common screen for careless respondents in online surveys. In three
-      experiments, failing an attention check predicts lower data quality, but excluding those who fail
-      changes the sample in ways that bias estimates. We recommend reporting results with and without
-      the exclusion rather than dropping respondents by default.
-
-  - key: placeholder2017panel
-    title: Panel Conditioning in Long-Running Political Surveys
-    authors: [Alex Placeholder, F. Coauthor]
-    year: 2017
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2017panel
-    abstract: >
-      Answering the same political questions repeatedly may change how panel members think and act.
-      Comparing fresh respondents with long-time members of a political panel, we find that panel
-      conditioning raises reported interest in politics and reported turnout, but not opinions on
-      policy questions.
-
-  - key: placeholder2015social
-    title: Social Desirability and Self-Reported Political Behavior
-    authors: [Alex Placeholder]
-    year: 2015
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2015social
-    abstract: >
-      People overstate behavior they see as good citizenship. Using a question wording experiment, we
-      show that face-saving response options reduce reported turnout, reported donations and reported
-      attendance at political meetings, consistent with social desirability bias in self-reports.
-
-  # --- Elections and turnout ---------------------------------------------------------------------
-
-  - key: placeholder2026mail
-    title: Mail Voting and the Turnout of Young Voters
-    authors: [Alex Placeholder, G. Coauthor]
-    year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026mail
-    abstract: >
-      Several states moved to sending every registered voter a mail ballot. Using the staggered
-      adoption of all-mail elections across counties and individual records from the voter file, we
-      estimate effects on turnout by age. Mail voting raises the turnout of young voters most, by about
-      four points, and the effect grows in later elections.
-
-  - key: placeholder2025registration
-    title: "Automatic Voter Registration: Who Joins the Rolls and Who Votes"
-    handle: Automatic Voter Registration
-    authors: [G. Coauthor, Alex Placeholder, H. Coauthor]
-    year: forthcoming
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2025registration
-    abstract: >
-      Automatic voter registration adds people to the voter rolls when they visit a state agency. We
-      follow new registrants in the voter file and find that automatic registration adds many people
-      who would not have registered, but few of them vote in the next election. Turnout gains are
-      concentrated among young and recently moved residents.
-
-  - key: placeholder2024polling
-    title: Polling Place Closures and Turnout
-    authors: [Alex Placeholder, H. Coauthor]
-    year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024polling
-    abstract: >
-      Counties closed polling places after rules for oversight changed. Comparing voters whose polling
-      place closed with neighbors whose polling place stayed open, we find that a closure lowers
-      election day turnout by two points; mail voting makes up only part of the drop. Effects are
-      largest where the new polling place is far away.
-
-  - key: placeholder2022validated
-    title: "Overreporting Turnout: Evidence from Validated Vote in Surveys"
-    authors: [Alex Placeholder, D. Coauthor]
-    year: 2022
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2022validated
-    abstract: >
-      Surveys report turnout well above official figures. Matching respondents from three surveys to
-      the voter file, we separate overreporting from the higher turnout of people who take surveys.
-      Overreporting is most common among educated and politically interested respondents, so
-      self-reported turnout overstates the gap in turnout between groups.
-
-  - key: placeholder2020wait
-    title: Waiting Times at the Polls
-    authors: [H. Coauthor, Alex Placeholder]
+  - key: hu_good_2020
+    title: "Good Me Bad Me: Prioritization of the Good-Self During Perceptual Decision-Making"
+    authors: ["Chuan-Peng Hu", "Yuxuan Lan", "C. Neil Macrae", "Jie Sui"]
     year: 2020
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2020wait
-    abstract: >
-      Long lines on election day may keep people from voting. Using smartphone location data from
-      polling places, we measure waiting times nationwide. Voters in poorer neighborhoods wait longer;
-      a long wait in one election lowers the chance a voter turns out in the next election.
-
-  - key: placeholder2018reminders
-    title: Do Text Message Reminders Raise Turnout?
-    authors: [Alex Placeholder, J. Coauthor]
-    year: 2018
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2018reminders
-    abstract: >
-      In a field experiment with half a million registered voters, we sent text message reminders
-      before a local election. Reminders raised turnout by less than one point overall, and more for
-      voters who had voted in the last local election. Reminders that named the polling place worked
-      best.
-
-  - key: placeholder2016local
-    title: Turnout in Local Elections
-    authors: [Alex Placeholder]
-    year: 2016
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2016local
-    abstract: >
-      Turnout in local elections is often below a quarter of registered voters. Using election
-      results from two thousand cities, we show that holding local elections on the same day as
-      national elections doubles turnout and makes local voters look more like the city's residents.
-
-  # --- Climate opinion -----------------------------------------------------------------------------
-
-  - key: placeholder2026heat
-    title: Heat Waves and Climate Change Concern
-    authors: [Alex Placeholder, I. Coauthor]
-    year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026heat
-    abstract: >
-      Do people worry more about climate change after a local heat wave? Linking daily temperature
-      records to a large rolling survey, we find that concern about climate change rises after
-      unusually hot weeks and fades within a month. The rise is similar across party lines.
-
-  - key: placeholder2025carbon
-    title: Framing a Carbon Tax
-    authors: [I. Coauthor, Alex Placeholder]
-    year: 2025
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2025carbon
-    abstract: >
-      Support for a carbon tax depends on how it is described. In a survey experiment in four
-      countries, telling respondents that revenue is returned as a dividend raises support for a carbon
-      tax by ten points; mentioning climate change in the framing has little effect once the dividend
-      is described.
-
-  - key: placeholder2024weather
-    title: Extreme Weather and Vote Choice
-    authors: [Alex Placeholder, I. Coauthor, F. Coauthor]
-    year: 2024
-    posted: 2022
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024weather
-    abstract: >
-      Floods and wildfires may change how people vote. Comparing election results in counties hit by
-      extreme weather with similar counties nearby, we find small gains for green parties after a
-      disaster and a drop in turnout where damage was severe. Effects fade by the following election.
-
-  - key: placeholder2023trust
-    title: Trust in Scientists and Climate Policy Support
-    authors: [E. Coauthor, Alex Placeholder]
-    year: 2023
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2023trust
-    abstract: >
-      People who trust scientists support climate policy more. Using panel survey data, we show that
-      changes in trust in scientists predict later changes in support for climate policy, but not the
-      reverse. A survey experiment confirms that endorsements by scientists raise support among those
-      who trust scientists.
-
-  - key: placeholder2021local
-    title: Local Opposition to Wind Farms
-    authors: [Alex Placeholder, J. Coauthor]
+    venue: "Collabra: Psychology"
+    url: "https://doi.org/10.1525/collabra.301"
+    abstract: >-
+      People display systematic priorities to self-related stimuli. As the self is not a unified entity, however, it
+      remains unclear which aspects of the self are crucial to producing this stimulus prioritization. To explore
+      this issue, we manipulated the valence of the self-concept (good me vs. bad me) — a core identity-based facet
+      of the self — using a standard shape-label association task in which participants initially learned the
+      associations (e.g., circle/good-self, triangle/good-other, diamond/bad-self, square/bad-other), after which
+      they completed shape-label matching and shape-categorization tasks, such that attention was directed to
+      different aspects of the stimuli (i.e., self-relevance and valence). The results revealed that responses were
+      more efficient to the good-self shape (vs. other shapes), regardless of the task that was undertaken. A
+      hierarchical drift diffusion model (HDDM) analysis indicated that this good-self prioritization effect was
+      underpinned by differences in the rate of information uptake. These findings demonstrate that activation of
+      the good-self representation exclusively facilitates perceptual decision-making, thereby furthering
+      understanding of the self-prioritization effect.
+  - key: liu_questionnaire_2020
+    title: "Questionnaire Data From the Revision of a Chinese Version of Free Will and Determinism Plus Scale"
+    authors: ["Qing-Lan Liu", "Fei Wang", "Wenjing Yan", "Kaiping Peng", "Jie Sui", "Chuan-Peng Hu"]
+    year: 2020
+    venue: "Journal of Open Psychology Data"
+    url: "https://doi.org/10.5334/jopd.49"
+    abstract: >-
+      We reported a questionnaire dataset accumulated from the revision of a Chinese version of Free Will and
+      Determinism Scale Plus (FAD+). In this dataset, we collected data from 1232 participants. The questionnaires
+      used in data collection included the FAD+ and 13 other widely-used questionnaires or tests (for example, the
+      Big Five Inventory, the Multidimensional Locus of Control, Rosenberg Self-esteem Scale, the General and
+      Personal Belief in a Just World Scale, the Chinese Disgust Sensitivity Scale, the Moral Identity
+      Questionnaire, the Moral Self-Image Scale). The sample size for these questionnaires are different, ranging
+      from 33 to 1100. Our preliminary analysis revealed that scores of these scales are reliable (Cronbach’s alpha:
+      .52~.87, McDonald’s omega: .63~.91). These data can be used for both research and educational purposes, e.g.,
+      examining cultural differences and measurement invariance on belief in free will, locus of control, belief in
+      just world. All data, together with their codebooks and manipulation code, are available at osf.io/t2nsw/.
+  - key: jones_which_2021
+    title: "To which world regions does the valence–dominance model of social perception apply?"
+    authors: ["Jones et al."]
     year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021local
-    abstract: >
-      Most people support renewable energy but some oppose projects near their homes. Surveying
-      residents before and after wind farms were built, we find that local opposition falls once the
-      wind farms operate, especially where residents share in the revenue.
-
-  - key: placeholder2019measuring
-    title: Measuring Climate Change Attitudes in Surveys
-    authors: [Alex Placeholder, C. Coauthor]
+    venue: "Nature Human Behaviour"
+    url: "https://doi.org/10.1038/s41562-020-01007-2"
+    abstract: >-
+      Over the past 10 years, Oosterhof and Todorov’s valence–dominance model has emerged as the most prominent
+      account of how people evaluate faces on social dimensions. In this model, two dimensions (valence and
+      dominance) underpin social judgements of faces. Because this model has primarily been developed and tested in
+      Western regions, it is unclear whether these findings apply to other regions. We addressed this question by
+      replicating Oosterhof and Todorov’s methodology across 11 world regions, 41 countries and 11,570 participants.
+      When we used Oosterhof and Todorov’s original analysis strategy, the valence–dominance model generalized
+      across regions. When we used an alternative methodology to allow for correlated dimensions, we observed much
+      less generalization. Collectively, these results suggest that, while the valence–dominance model generalizes
+      very well across regions when dimensions are forced to be orthogonal, regional differences are revealed when
+      we use different extraction methods and correlate and rotate the dimension reduction solution.
+  - key: hu_distinct_2016
+    title: "Distinct and common aspects of physical and psychological self-representation in the brain: A meta-analysis of self-bias in facial and self-referential judgements"
+    authors: ["Hu et al."]
+    year: 2016
+    venue: "Neuroscience & Biobehavioral Reviews"
+    url: "https://doi.org/10.1016/j.neubiorev.2015.12.003"
+    abstract: >-
+      The neural representation of self is a fundamental question for brain research. Employing activation
+      likelihood estimation (ALE) meta-analyses, we assessed the commonalities and distinctions between different
+      components of the self by focusing on the ‘physical’ self and the ‘psychological’ self – assessed respectively
+      through face processing and self-referential tasks. We first conducted ALE meta-analyses by computing the
+      convergence of findings on brain activation in self-face recognition and self-referential studies
+      respectively. Contrast and conjunction analyses of these two meta-analytic results were then applied to
+      extract the distinctions and commonalities in self-face and self-reference tasks. Facial self processing was
+      particularly associated with lateral brain regions with a right hemispheric dominance, while processing
+      psychological self predominantly activated cortical midline structures, more specifically the anterior
+      cingulate cortex/superior frontal cortex. In contrast, the conjunction analyses showed that the two aspects of
+      self-processing recruit the dorsal anterior cingulate cortex and the left inferior frontal gyrus extending to
+      the insula. A framework including both distinct and common neural representation of selfs is discussed.
+  - key: bago_situational_2022
+    title: "Situational factors shape moral judgements in the trolley dilemma in Eastern, Southern and Western countries in a culturally diverse sample"
+    authors: ["Bago et al."]
+    year: 2022
+    venue: "Nature Human Behaviour"
+    url: "https://doi.org/10.1038/s41562-022-01319-5"
+    abstract: >-
+      The study of moral judgements often centres on moral dilemmas in which options consistent with deontological
+      perspectives (that is, emphasizing rules, individual rights and duties) are in conflict with options
+      consistent with utilitarian judgements (that is, following the greater good based on consequences). Greene et
+      al. (2009) showed that psychological and situational factors (for example, the intent of the agent or the
+      presence of physical contact between the agent and the victim) can play an important role in moral dilemma
+      judgements (for example, the trolley problem). Our knowledge is limited concerning both the universality of
+      these effects outside the United States and the impact of culture on the situational and psychological factors
+      affecting moral judgements. Thus, we empirically tested the universality of the effects of intent and personal
+      force on moral dilemma judgements by replicating the experiments of Greene et al. in 45 countries from all
+      inhabited continents. We found that personal force and its interaction with intention exert influence on moral
+      judgements in the US and Western cultural clusters, replicating and expanding the original findings. Moreover,
+      the personal force effect was present in all cultural clusters, suggesting it is culturally universal. The
+      evidence for the cultural universality of the interaction effect was inconclusive in the Eastern and Southern
+      cultural clusters (depending on exclusion criteria). We found no strong association between
+      collectivism/individualism and moral dilemma judgements.
+  - key: nicole_global_2022
+    title: "A global experiment on motivating social distancing during the COVID-19 pandemic"
+    authors: ["Psychological Science Accelerator Self-Determination Theory Collaboration et al."]
+    year: 2022
+    venue: "Proceedings of the National Academy of Sciences"
+    url: "https://doi.org/10.1073/pnas.2111091119"
+    abstract: >-
+      Finding communication strategies that effectively motivate social distancing continues to be a global public
+      health priority during the COVID-19 pandemic. This cross-country, preregistered experiment ( n = 25,718 from
+      89 countries) tested hypotheses concerning generalizable positive and negative outcomes of social distancing
+      messages that promoted personal agency and reflective choices (i.e., an autonomy-supportive message) or were
+      restrictive and shaming (i.e., a controlling message) compared with no message at all. Results partially
+      supported experimental hypotheses in that the controlling message increased controlled motivation (a poorly
+      internalized form of motivation relying on shame, guilt, and fear of social consequences) relative to no
+      message. On the other hand, the autonomy-supportive message lowered feelings of defiance compared with the
+      controlling message, but the controlling message did not differ from receiving no message at all.
+      Unexpectedly, messages did not influence autonomous motivation (a highly internalized form of motivation
+      relying on one’s core values) or behavioral intentions. Results supported hypothesized associations between
+      people’s existing autonomous and controlled motivations and self-reported behavioral intentions to engage in
+      social distancing. Controlled motivation was associated with more defiance and less long-term behavioral
+      intention to engage in social distancing, whereas autonomous motivation was associated with less defiance and
+      more short- and long-term intentions to social distance. Overall, this work highlights the potential harm of
+      using shaming and pressuring language in public health communication, with implications for the current and
+      future global health challenges.
+  - key: zickfeld_kama_2019
+    title: "Kama muta: Conceptualizing and measuring the experience often labelled being moved across 19 nations and 15 languages."
+    authors: ["Zickfeld et al."]
     year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019measuring
-    abstract: >
-      Survey questions about climate change differ widely in wording, which makes estimates hard to
-      compare. In a large question wording experiment, we show that measured concern about climate
-      change moves by up to twenty points with wording, and we propose a short battery of questions
-      that gives stable estimates across survey modes.
+    venue: "Emotion"
+    url: "https://doi.org/10.1037/emo0000450"
+    abstract: >-
+      English-speakers sometimes say that they feel "moved to tears," "emotionally touched," "stirred," or that
+      something "warmed their heart;" other languages use similar passive contact metaphors to refer to an affective
+      state. The authors propose and measure the concept of kama muta to understand experiences often given these
+      and other labels. Do the same experiences evoke the same kama muta emotion across nations and languages? They
+      conducted studies in 19 different countries, 5 continents, 15 languages, with a total of 3,542 participants.
+      They tested the construct while validating a comprehensive scale to measure the appraisals, valence, bodily
+      sensations, motivation, and lexical labels posited to characterize kama muta. The results are congruent with
+      theory and previous findings showing that kama muta is a distinct positive social relational emotion that is
+      evoked by experiencing or observing a sudden intensification of communal sharing. It is commonly accompanied
+      by a warm feeling in the chest, moist eyes or tears, chills or piloerection, feeling choked up or having a
+      lump in the throat, buoyancy, and exhilaration. It motivates affective devotion and moral commitment to
+      communal sharing. Although the authors observed some variations across cultures, these 5 facets of kama muta
+      are highly correlated in every sample, supporting the validity of the construct and the measure. (PsycINFO
+      Database Record (c) 2019 APA, all rights reserved).
+  - key: hu_data_2019
+    title: "Data from the Human Penguin Project, a cross-national dataset testing social thermoregulation principles"
+    authors: ["Hu et al."]
+    year: 2019
+    venue: "Scientific Data"
+    url: "https://doi.org/10.1038/s41597-019-0029-2"
+    abstract: >-
+      In the Human Penguin Project ( N = 1755), 15 research groups from 12 countries collected body temperature,
+      demographic variables, social network indices, seven widely-used psychological scales and two newly developed
+      questionnaires ( the Social Thermoregulation and Risk Avoidance Questionnaire (STRAQ-1) and the Kama Muta
+      Frequency Scale (KAMF)). They were collected to investigate the relationship between environmental factors
+      (e.g., geographical, climate etc.) and human behaviors, which is a long-standing inquiry in the scientific
+      community. More specifically, the present project was designed to test principles surrounding the idea of
+      social thermoregulation , which posits that social networks help people to regulate their core body
+      temperature. The results showed that all scales in the current project have sufficient to good psychometrical
+      properties. Unlike previous crowdsourced projects, this dataset includes not only the cleaned raw data but
+      also all the validation of questionnaires in 9 different languages, thus providing a valuable resource for
+      psychological scientists who are interested in cross-national, environment-human interaction studies.
+  - key: ijzerman_human_2018
+    title: "The Human Penguin Project: Climate, Social Integration, and Core Body Temperature"
+    authors: ["IJzerman et al."]
+    year: 2018
+    venue: "Collabra: Psychology"
+    url: "https://doi.org/10.1525/collabra.165"
+    abstract: >-
+      Social thermoregulation theory posits that modern human relationships are pleisiomorphically organized around
+      body temperature regulation. In two studies (N = 1755) designed to test the principles from this theory, we
+      used supervised machine learning to identify social and non-social factors that relate to core body
+      temperature. This data-driven analysis found that complex social integration (CSI), defined as the number of
+      high-contact roles one engages in, is a critical predictor of core body temperature. We further used a
+      cross-validation approach to show that colder climates relate to higher levels of CSI, which in turn relates
+      to higher CBT (when climates get colder). These results suggest that despite modern affordances for regulating
+      body temperature, people still rely on social warmth to buffer their bodies against the cold.
+  - key: chuan-peng_seeking_2020
+    title: "Seeking the “Beauty Center” in the Brain: A Meta-Analysis of fMRI Studies of Beautiful Human Faces and Visual Art"
+    authors: ["Chuan-Peng Hu", "Yi Huang", "Simon B. Eickhoff", "Kaiping Peng", "Jie Sui"]
+    year: 2020
+    venue: "Cognitive, Affective, & Behavioral Neuroscience"
+    url: "https://doi.org/10.3758/s13415-020-00827-z"
+    abstract: >-
+      During the past two decades, cognitive neuroscientists have sought to elucidate the common neural basis of the
+      experience of beauty. Still, empirical evidence for such common neural basis of different forms of beauty is
+      not conclusive. To address this question, we performed an activation likelihood estimation (ALE) meta-analysis
+      on the existing neuroimaging studies of beauty appreciation of faces and visual art by nonexpert adults (49
+      studies, 982 participants, meta-data are available at https://osf.io/s9xds/). We observed that perceiving
+      these two forms of beauty activated distinct brain regions: While the beauty of faces convergently activated
+      the left ventral striatum, the beauty of visual art convergently activated the anterior medial prefrontal
+      cortex (aMPFC). However, a conjunction analysis failed to reveal any common brain regions for the beauty of
+      visual art and faces. The implications of these results are discussed.
+  - key: dorison_covid-19_2022
+    title: "In COVID-19 Health Messaging, Loss Framing Increases Anxiety with Little-to-No Concomitant Benefits: Experimental Evidence from 84 Countries"
+    authors: ["Dorison et al."]
+    year: 2022
+    venue: "Affective Science"
+    url: "https://doi.org/10.1007/s42761-022-00128-3"
+    abstract: >-
+      The COVID-19 pandemic (and its aftermath) highlights a critical need to communicate health information
+      effectively to the global public. Given that subtle differences in information framing can have meaningful
+      effects on behavior, behavioral science research highlights a pressing question: Is it more effective to frame
+      COVID-19 health messages in terms of potential losses (e.g., “If you do not practice these steps, you can
+      endanger yourself and others”) or potential gains (e.g., “If you practice these steps, you can protect
+      yourself and others”)? Collecting data in 48 languages from 15,929 participants in 84 countries, we
+      experimentally tested the effects of message framing on COVID-19-related judgments, intentions, and feelings.
+      Loss- (vs. gain-) framed messages increased self-reported anxiety among participants cross-nationally with
+      little-to-no impact on policy attitudes, behavioral intentions, or information seeking relevant to pandemic
+      risks. These results were consistent across 84 countries, three variations of the message framing wording, and
+      560 data processing and analytic choices. Thus, results provide an empirical answer to a global communication
+      question and highlight the emotional toll of loss-framed messages. Critically, this work demonstrates the
+      importance of considering unintended affective consequences when evaluating nudge-style interventions.
+  - key: liu_effectiveness_2024
+    title: "The effectiveness of self: A meta‐analysis of using self‐referential encoding techniques in education"
+    authors: ["Zheng Liu", "Jiahui Wen", "Yikang Liu", "Chuan-Peng Hu"]
+    year: 2024
+    venue: "British Journal of Educational Psychology"
+    url: "https://doi.org/10.1111/bjep.12636"
+    abstract: >-
+      Background Self‐related information is difficult to ignore and forget, which brings valuable implications for
+      educational practice. Self‐referential encoding techniques involve integrating self‐referencing cues during
+      the processing of learning material. However, the evidence base and effective implementation boundaries for
+      these techniques in teaching and learning remain uncertain due to research variability. Aims The present
+      meta‐analysis aims to quantitatively synthesize the results from studies applying self‐referential encoding
+      techniques in education. Methods The analysis was based on data from 20 independent samples, including 1082
+      students from 13 primary studies identified through a systematic literature search. Results Results from
+      random effect models show that incorporating self‐referential encoding techniques improved learning ( g = .40,
+      95% CI [.18, .62]). Subgroup analysis showed that the valence of learning material serves as a significant
+      boundary condition for this strategy. The students' cohorts, types of learning materials, and research context
+      did not moderate the effect sizes. Conclusions Our results suggest that incorporating self‐referential
+      encoding techniques on negative materials shows an aversive effect. Overall, there is a universal benefit to
+      using self‐referential encoding techniques as an appropriate design guideline in educational contexts.
+      Implications for teaching practice and future directions are discussed. Further studies are needed to
+      investigate the effectiveness in more diverse educational and teaching situations.
+  - key: li_extended_2025
+    title: "An extended Chinese social evaluative word list"
+    authors: ["Lulu Li", "Qingrong Chen", "Chuan-Peng Hu"]
+    year: 2025
+    venue: "Behavior Research Methods"
+    url: "https://doi.org/10.3758/s13428-025-02760-w"
+    abstract: >-
+      Social evaluation, i.e., people's views of self, others, and groups, is ubiquitous and embedded in our
+      language. In turn, social evaluative words are used intensively in studies of human social evaluation.
+      However, standardized Chinese word lists for social evaluation are under-developed; the only available word
+      lists are based on the big-two model of social evaluation (i.e., agency and warmth) and cover small numbers of
+      words. To fill the gap, we conducted a survey with a relatively large sample (n = 1270, 50% female) and a
+      large number of words (1908) that might describe extended social evaluative dimensions: appearance,
+      socioeconomic status, sociability, competence, and morality. The participants rated the extent to which each
+      word described a certain social evaluation dimension and how positive/negative each word was. Based on this
+      dataset, we selected words that dominantly describe one of the five above-mentioned dimensions. The final word
+      list has 1040 words, including 245 appearance words (143 positive, 11 neutral, 91 negative), 108 socioeconomic
+      status words (36 positive, 2 neutral, 70 negative), 93 sociability words (53 positive, 5 neutral, 35
+      negative), 261 competence words (185 positive, 4 neutral, 72 negative), and 333 morality words (149 positive,
+      1 neutral, 183 negative). This word list provides an extended Chinese social evaluative word list and will
+      serve as a useful resource for researchers in social psychology, linguistics, sociology, and computational
+      social science.
+  - key: sun_dataset_2023
+    title: "A dataset of cognitive ontology for neuroimaging studies of self-reference"
+    authors: ["Shuting Sun", "Nan Wang", "Jiahui Wen", "Chuan-Peng Hu"]
+    year: 2023
+    venue: "China Scientific Data"
+    url: "https://doi.org/10.11922/11-6035.csd.2022.0047.zh"
+    abstract: >-
+      自我参照(self-reference, 或自我参照加工)指人们加工与自己相关的信息时的认知过程。认知神经科学领域对“自我参照”进行诸多研究以理解人类自我认知的神经基础。但是,
+      “自我参照”一词在不同研究中是否表征着相同的心理过程? 这一根本问题鲜受关注。本研究尝试初步建立自我参照的本体论数据集以检验该问题。使用规范化流程系统地检索文献并筛选文章,
+      随后两位独立的编码者对纳入文章在行为和神经层面对自我参照的操作化定义进行编码并标准化, 形成“自我参照的神经成像认知本体论数据集”。本数据集来自66篇神经成像论文,
+      包括行为与神经层面对自我参照的操作化定义(以CSV文件格式保存)、不同操作化定义下自我参照所激活大脑区域的坐标数据(以BrainMap格式保存)、说明手册。数据编码的一致性分析表明,
+      编码结果可靠。与自动化元分析数据库Neurosynth相比, 本数据集的论文筛选更加精准, 且能够比较自我参照的不同操作化定义所激活脑区的异同,
+      为理解自我参照的神经基础提供更精确的结果。本数据集为深入理解人类自我认知的神经机制提供基础, 也为其他类似的元研究数据集的创建提供参考, 促进认知本体论的研究。
+  - key: duan_assessing_2024
+    title: "Assessing the measurement invariance of Free Will and Determinism Plus scale across four languages: a registered report"
+    authors: ["Duan et al."]
+    year: 2024
+    venue: "Royal Society Open Science"
+    url: "https://doi.org/10.1098/rsos.220876"
+    abstract: >-
+      Free will is assumed to be the core of an individual’s self-concept. Belief in free will has been studied
+      extensively and was found to be correlated with many behavioural and psychological outcomes. Although
+      developed and validated in the West, the Free will and Determinism Plus (FAD-Plus) scale has been translated,
+      used, and interpreted as a measurement of free will beliefs in multiple cultures. However, the cross-cultural
+      measurement invariance of FAD-Plus has not been examined. Given the cultural differences in understanding the
+      concept of ‘free will’, items of FAD-Plus may have different interpretations in different cultures, which may
+      compromise its cross-cultural measurement invariance. To provide empirical evidence for the lack of
+      cross-cultural measurement invariance, we collected data in China and analyzed these data together with open
+      datasets of FAD-Plus in three other languages: Japanese, French and English. We only found partial measurement
+      invariance between the Chinese and English datasets, as well as the Japanese and English datasets. These
+      results provided the first assessment of cross-cultural measure invariance of FAD-Plus. We discussed the
+      potential implications of the current study for future studies in the field.
+  - key: liu_multiverse_2025
+    title: "A multiverse assessment of the reliability of the self-matching task as a measurement of the self-prioritization effect"
+    authors: ["Zheng Liu", "Mengzhen Hu", "Yuanrui Zheng", "Jie Sui", "Chuan-Peng Hu"]
+    year: 2025
+    venue: "Behavior Research Methods"
+    url: "https://doi.org/10.3758/s13428-024-02538-6"
+    abstract: >-
+      The self-matching task (SMT) is widely used to investigate the cognitive mechanisms underlying the
+      self-prioritization effect (SPE), wherein performance is enhanced for self-associated stimuli compared to
+      other-associated ones. Although the SMT robustly elicits the SPE, there is a lack of data quantifying the
+      reliability of this paradigm. This is problematic, given the prevalence of the reliability paradox in
+      cognitive tasks: many well-established cognitive tasks demonstrate relatively low reliability when used to
+      evaluate individual differences, despite exhibiting replicable effects at the group level. To fill this gap,
+      this preregistered study investigated the reliability of SPE derived from the SMT using a multiverse approach,
+      combining all possible indicators and baselines reported in the literature. We first examined the robustness
+      of 24 SPE measures across 42 datasets (N = 2250) using a meta-analytical approach. We then calculated the
+      split-half reliability (r) and intraclass correlation coefficient (ICC2) for each SPE measure. Our findings
+      revealed a robust group-level SPE across datasets. However, when evaluating individual differences, SPE
+      indices derived from reaction time (RT) and efficiency exhibited relatively higher, compared to other SPE
+      indices, but still unsatisfied split-half reliability (approximately 0.5). The reliability across multiple
+      time points, as assessed by ICC2, RT, and efficiency, demonstrated moderate levels of test–retest reliability
+      (close to 0.5). These findings revealed the presence of a reliability paradox in the context of SMT-based SPE
+      assessment. We discussed the implications of how to enhance individual-level reliability using this paradigm
+      for future study design.
+  - key: gamboa_obliviate_2022
+    title: "Obliviate! Reviewing Neural Fundamentals of Intentional Forgetting from a Meta-Analytic Perspective"
+    authors: ["Olga Lucia Gamboa", "Chuan-Peng Hu", "Christian E. Salas", "Kenneth S. L. Yuen"]
+    year: 2022
+    venue: "Biomedicines"
+    url: "https://doi.org/10.3390/biomedicines10071555"
+    abstract: >-
+      Intentional forgetting (IF) is an important adaptive mechanism necessary for correct memory functioning,
+      optimal psychological wellbeing, and appropriate daily performance. Due to its complexity, the
+      neuropsychological processes that give birth to successful intentional forgetting are not yet clearly known.
+      In this study, we used two different meta-analytic algorithms, Activation Likelihood Estimation (ALE) & Latent
+      Dirichlet Allocation (LDA) to quantitatively assess the neural correlates of IF and to evaluate the degree of
+      compatibility between the proposed neurobiological models and the existing brain imaging data. We found that
+      IF involves the interaction of two networks, the main “core regions” consisting of a primarily
+      right-lateralized frontal-parietal circuit that is activated irrespective of the paradigm used and sample
+      characteristics and a second less constrained “supportive network” that involves frontal-hippocampal
+      interactions when IF takes place. Additionally, our results support the validity of the inhibitory or thought
+      suppression hypothesis. The presence of a neural signature of IF that is stable regardless of experimental
+      paradigms is a promising finding that may open new venues for the development of effective clinical
+      interventions.
+  - key: liu_behavioral_2024
+    title: "Behavioral and cognitive neuroscience findings regarding assumptions of the evidence accumulation model"
+    authors: ["Yikang Liu", "Chuan-Peng Hu"]
+    year: 2024
+    venue: "Chinese Science Bulletin"
+    url: "https://doi.org/10.1360/tb-2023-1080"
+    abstract: >-
+      The evidence accumulation models (EAM) are one of the main cognitive models of human decision-making, which
+      assumes that decision-makers continuously gather information and integrate it into evidence relevant to the
+      decision, a decision is made once the accumulated evidence reached a predefined threshold. Because of the
+      widespread of these models, , some researchers stated that it has reached a theoretical plateau. However, the
+      theoretical assumptions of EAM have not been rigorously examined. Taking the drift diffusion model (DDM), the
+      most widely used EAM computational model, as an example, there are five underlying assumptions: (1) the
+      universality of evidence accumulation, (2) the selectivity of evidence accumulation, (3) linear integration of
+      evidence, (4) a constant decision criterion, and (5) decision-making is independent of motor execution. After
+      reviewing empirical studies that directly tested these five assumptions, we found that DDM has been widely
+      applied to perceptual decision-making, memory and value-based decision-making tasks, among others, but has
+      only been verified the evidence accumulation process in perceptual decision-making tasks. The assumption that
+      evidence accumulates linearly has been supported by data from perceptual decision-making experiment, but its
+      validity in value-based decision-making is questioned. As for the assumption of the selectivity of evidence
+      accumulation, there lack of enough empirical studies. The fourth assumption, the decision criterion is
+      constant, is highly controversial, several other evidence accumulation models challenged this assumption. The
+      last assumption, decision-making is independent of motor execution, only received attention in recent years,
+      but empirical studies questioned this assumption. Together, our review suggested that empirical evidence for
+      the assumptions of DDM is not balanced, and some assumptions were only examined by few empirical studies.. At
+      the same time, by clearly stating the model assumptions and reviewing the empirical evidence, we showed that
+      clear and transparent specifications of model assumptions are helpful for a comprehensive and systematic
+      evaluation of the model, thus facilitate the update of models, the development of theories, and ultimately,
+      deepen our understanding of human cognitive processes.
+  - key: mou_chineseeeg_2024
+    title: "ChineseEEG: A Chinese Linguistic Corpora EEG Dataset for Semantic Alignment and Neural Decoding"
+    authors: ["Mou et al."]
+    year: 2024
+    venue: "Scientific Data"
+    url: "https://doi.org/10.1038/s41597-024-03398-7"
+    abstract: >-
+      An Electroencephalography (EEG) dataset utilizing rich text stimuli can advance the understanding of how the
+      brain encodes semantic information and contribute to semantic decoding in brain-computer interface (BCI).
+      Addressing the scarcity of EEG datasets featuring Chinese linguistic stimuli, we present the ChineseEEG
+      dataset, a high-density EEG dataset complemented by simultaneous eye-tracking recordings. This dataset was
+      compiled while 10 participants silently read approximately 13 hours of Chinese text from two well-known
+      novels. This dataset provides long-duration EEG recordings, along with pre-processed EEG sensor-level data and
+      semantic embeddings of reading materials extracted by a pre-trained natural language processing (NLP) model.
+      As a pilot EEG dataset derived from natural Chinese linguistic stimuli, ChineseEEG can significantly support
+      research across neuroscience, NLP, and linguistics. It establishes a benchmark dataset for Chinese semantic
+      decoding, aids in the development of BCIs, and facilitates the exploration of alignment between large language
+      models and human cognitive processes. It can also aid research into the brain’s mechanisms of language
+      processing within the context of the Chinese natural language.
+  - key: zhu_effectiveness_2025
+    title: "The Effectiveness of Unimodal and Multimodal Warnings on Drivers’ Response Time: A Meta-Analysis"
+    authors: ["Zhu et al."]
+    year: 2025
+    venue: "Applied Sciences"
+    url: "https://doi.org/10.3390/app15020527"
+    abstract: >-
+      Driving warning systems are of great help in notifying emergencies. Based on the results of former studies as
+      well as the multisensory integration effect (MIE), the current meta-analysis investigated the effectiveness of
+      utilizing unimodal (i.e., auditory, visual, and tactile) and multimodal (i.e., bimodal and trimodal) driving
+      warning systems in drivers’ response time. Sixty eligible articles representing 308 individual studies were
+      included in this meta-analysis. The results showed: First, both auditory warnings (pooled Hedges’ g = 0.98,
+      95% CI: 0.34 to 1.61, p < 0.01) and tactile warnings (pooled Hedges’ g = 0.77, 95% CI: 0.22 to 1.32, p < 0.01)
+      were found to reduce the response time significantly compared to no warning, but visual warnings did not
+      produce significant benefit; Second, tactile warnings outperformed the visual warnings (pooled Hedges’ g =
+      0.74, 95% CI: 0.11 to 1.37, p < 0.05); Third, auditory-tactile bimodal warnings surpassed unimodal warnings (p
+      < 0.05); Fourth, drivers’ response time under trimodal warning conditions were shorter than that under bimodal
+      warning conditions but not in a significant level. Overall, the results support multisensory redundant signal
+      effect hypothesis in multimodal conditions. Current study provides a quantitative understanding of the
+      effectiveness of driving warnings and could contribute to the design of related technologies.
+  - key: pan_dockerhddm_2025
+    title: "dockerHDDM: A User-Friendly Environment for Bayesian Hierarchical Drift-Diffusion Modeling"
+    authors: ["Pan et al."]
+    year: 2025
+    venue: "Advances in Methods and Practices in Psychological Science"
+    url: "https://doi.org/10.1177/25152459241298700"
+    abstract: >-
+      Drift-diffusion models (DDMs) are pivotal in understanding evidence-accumulation processes during
+      decision-making across psychology, behavioral economics, neuroscience, and psychiatry. Hierarchical DDMs
+      (HDDMs), a Python library for hierarchical Bayesian estimation of DDMs, has been widely used among
+      researchers, including researchers with limited coding proficiency, in fitting DDMs and other sequential
+      sampling models. However, issues of compatibility in installation and lack of support for more recent
+      Bayesian-modeling functionalities pose serious challenges for new users, limiting broader adaptation and
+      reproducibility of HDDMs. To address these issues, we created dockerHDDM, a user-friendly computational
+      environment for HDDMs with new features. dockerHDDM brings three improvements: (a) easy to install once docker
+      is installed, ensuring reproducibility and saving time for researchers; (b) compatible with machines with
+      Apple chips; (c) seamless integration with ArviZ, a state-of-the-art Bayesian-modeling library. This tutorial
+      serves as a practical, hands-on guide for researchers to leverage dockerHDDM’s capabilities in conducting
+      efficient Bayesian hierarchical analysis of DDMs. The notebook presented here and in the docker image will
+      enable researchers with various programming levels to model their data with HDDMs.
+  - key: buchanan_measuring_2025
+    title: "Measuring the semantic priming effect across many languages"
+    authors: ["Buchanan et al."]
+    year: 2025
+    venue: "Nature Human Behaviour"
+    url: "https://doi.org/10.1038/s41562-025-02254-x"
+    abstract: >-
+      Semantic priming has been studied for nearly 50 years across various experimental manipulations and
+      theoretical frameworks. Although previous studies provide insight into the cognitive underpinnings of semantic
+      representations, they have suffered from small sample sizes and a lack of linguistic and cultural diversity.
+      In this Registered Report, we measured the size and the variability of the semantic priming effect across 19
+      languages (n = 25,163 participants analysed) by creating the largest available database of semantic priming
+      values using an adaptive sampling procedure. We found evidence for semantic priming in terms of differences in
+      response latencies between related word-pair conditions and unrelated word-pair conditions. Model comparisons
+      showed that the inclusion of a random intercept for language improved model fit, providing support for
+      variability in semantic priming across languages. This study highlights the robustness and variability of
+      semantic priming across languages and provides a rich, linguistically diverse dataset for further analysis.
+      The Stage 1 protocol for this Registered Report was accepted in principle on 15 July 2022. The protocol, as
+      accepted by the journal, can be found at https://osf.io/u5bp6(registration) or https://osf.io/q4fjy(preprint
+      version 6, 31 May 2022).
+  - key: karnani_high_2026
+    title: "High spatial frequency signals drive emotion-related perceptual decision making under emotion-guided attention."
+    authors: ["Karnani et al."]
+    year: 2026
+    venue: "Emotion"
+    url: "https://doi.org/10.1037/emo0001595"
+    abstract: >-
+      How we detect and perceive threats and other emotional objects has long been a central theme in affective
+      science research. Recent studies have emphasized that top-down, emotion-guided attention impacts perceptual
+      decision making of emotional stimuli. While the influential low road hypothesis proposes spatial frequency
+      (SF) being an important factor in threat detection, a crucial outstanding question is how emotional
+      information—carried in different SF signals—is processed in perceptual decision making under emotion-guided
+      attention. Over a series of five experiments, we measured participants’ (N = 219) emotion-related decision
+      making, examining the interaction of top-down (attention) and bottom-up (emotion expression, and SF) factors.
+      Results showed there was significantly better performance in detecting high (H)SF compared to low (L)SF
+      fearful targets under emotion-guided attention; this pattern also emerged for happy target detection. However,
+      in a gender-identification task, better performance for HSF fearful stimuli was not observed. Drift diffusion
+      modeling revealed that emotion-guided attention enhanced the evidence accumulation for HSF compared to LSF
+      information. These results support the notion that while the fast low road may be responsible for allowing
+      threat to capture our attention in a bottom-up manner, detailed information beyond the low road may be more
+      efficient in driving top-down-guided identification of the threatening or emotional object. Findings from this
+      series of experiments indicate the potentially context-dependent functions of bottom-up and top-down factors
+      in threat detection and perception as well as emotion perception in general. (PsycInfo Database Record (c)
+      2025 APA, all rights reserved)
+  - key: xia_how_2026
+    title: "How sleeping minds decide: State-specific reconfigurations of lexical decision-making"
+    authors: ["Xia et al."]
+    year: 2026
+    venue: "PLOS Computational Biology"
+    url: "https://doi.org/10.1371/journal.pcbi.1014007"
+    abstract: >-
+      Sleep has traditionally been conceptualized as a state of cognitive disconnection, yet emerging evidence
+      indicates that decision-making capacities persist across sleep stages. Here, we elucidate the computational
+      mechanisms underlying real-time lexical decision-making during polysomnographically-verified sleep, using
+      facial electromyography and hierarchical drift diffusion modeling in both healthy individuals and participants
+      with narcolepsy. We found that lexical decision-making was preserved during N1 and lucid REM sleep, but relied
+      on distinct computational strategies: in N1 sleep, both enhanced sensory-motor processing and increased
+      evidence accumulation supported decisions about words, whereas in lucid REM sleep, lexical decisions were
+      driven exclusively by evidence accumulation processes. Cross-state comparisons revealed two fundamental
+      principles: (1) Selective preservation—during N1 sleep, lexical decisions for words were maintained while
+      those for pseudowords were selectively impaired, indicating that cognitive resources during sleep are
+      preferentially allocated to meaningful stimuli; (2) Parallel strategic adaptations—during lucid REM sleep,
+      participants increased their decision thresholds, requiring more evidence before responding, which helped
+      maintain accuracy even though the efficiency of evidence accumulation was reduced. Our findings demonstrate
+      that, rather than a passive decline, sleep involves dynamic and state-specific reconfiguration of the
+      computational mechanisms underlying decision-making, with important implications for understanding
+      consciousness and cognitive flexibility.
+  - key: cai2020network
+    title: "变量间的网络分析模型及其应用"
+    authors: ["蔡玉清", "董书阳", "袁帅", "Chuan-Peng Hu"]
+    year: 2020
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2020.00178"
+    abstract: >-
+      变量间的网络分析模型近年来被广泛应用于心理学研究。不同于将潜变量作为观测变量的共同先导因素的潜变量模型, 网络分析模型将观测变量作为初级指标, 采用图论的方法建立观测变量之间的关系网络, 其中变量为网络的节点,
+      而变量间的关系是节点之间的连线。因此网络分析可以突显观测变量之间的联系以及观测变量相互影响而形成的系统。通过变量网络中基于各个节点特征的指标(如中心性)以及基于整体结构特征的指标(如小世界性),
+      网络分析为研究各种心理现象提供了新的可视化的描述方式和理解视角。近10年来, 网络分析的方法已在人格心理学、社会心理学和临床心理学等领域得到一定的应用。未来研究应继续发展和完善网络分析模型的理论和方法,
+      使之运用到更多的数据类型和更广的研究领域中。
+  - key: hu2015neuroimaging
+    title: "神经成像数据的元分析"
+    authors: ["Chuan-Peng Hu", "邸新", "李佳蔚", "隋洁", "彭凯平"]
+    year: 2015
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2015.01118"
+    abstract: >-
+      随着高空间分辨率神经成像技术如fMRI和PET的普及, 神经成像研究报告的数量增长迅猛。文献的积累为研究者提供了大量的数据,
+      研究者可以通过对文献的分析来验证研究结论以及提出新的假设。由于神经成像研究的主要目的之一在于寻求认知过程与脑区的空间位置对应关系, 基于坐标的元分析方法满足了这种需求, 成为神经成像数据元分析中主导的方法。其中,
+      激活可能性估计法(Activation Likelihood Estimation, ALE)由于方法上的合理性和使用上的便利, 成为当前使用最广泛的基于坐标的元分析方法。本文首先介绍了ALE方法的基本原理,
+      并在此基础上讨论了神经成像数据元分析的两种主要思路：寻找多个研究的一致性以及寻找脑区激活的调节变量。此外, 文章还介绍了新近流行的脑连通性元分析模型(MACM), 即使用元分析方法进行功能连通性分析。最后,
+      文章讨论了当前神经成像数据元分析的发展趋势。
+  - key: wang2023bayesiananova
+    title: "贝叶斯方差分析在JASP中的实现"
+    authors: ["王允宏", "Don van den Bergh", "Frederik Aust", "Alexander Ly", "Eric-Jan Wagenmakers", "Chuan-Peng Hu"]
+    year: 2023
+    venue: "心理技术与应用"
+    url: "https://doi.org/10.16842/j.cnki.issn2095-5588.2023.09.002"
+    abstract: >-
+      贝叶斯统计应用于假设检验的方法贝叶斯因子在心理学研究中的应用日渐增加。贝叶斯因子分别量化支持相应假设或模型的证据，进而根据其大小做出当前数据更为支持哪种假设或模型的判断。然而，国内尙缺乏对方差分析的贝叶斯因子的原理与应用的介绍。本文首先介绍进行贝叶斯方差分析的基本思路及其计算原理，并结合实例数据，展示如何在JASP中对五种常用的心理学实验设计(单因素组间设计、单因素组内设计、二因素组间设计、二因素组内设计和二因素混合设计)进行贝叶斯方差分析及如何解读和汇报结果。贝叶斯方差分析提供了一个能有效替代传统方差分析的方案，是研究者进行统计推断的有力工具。
+  - key: zheng2024sequential
+    title: "贝叶斯因子序列分析：实验设计中平衡信息与效率的新方法"
+    authors: ["郑元瑞", "Chuan-Peng Hu"]
+    year: 2024
+    venue: "应用心理学"
+    url: "https://doi.org/10.20058/j.cnki.cjap.022218"
+    abstract: >-
+      实验设计的关键是平衡信息量与效率。贝叶斯因子序列分析利用贝叶斯因子不断更新证据的特点，通过贝叶斯因子标准和在收集数据过程的序列分析来平衡信息量与效率。本文展示如何使用开源软件JASP和R实现该分析的三个步骤：确定关键效应、确定停止标准、数据收集中序列分析并决策。该方法考虑现实条件且简单易行，可帮助研究者更有效进行实验。
+  - key: hu2018bayesfactor
+    title: "贝叶斯因子及其在JASP中的实现"
+    authors: ["Chuan-Peng Hu", "孔祥祯", "Eric-Jan Wagenmakers", "Alexander Ly", "彭凯平"]
+    year: 2018
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2018.00951"
+    abstract: >-
+      统计推断在科学研究中起到关键作用, 然而当前科研中最常用的经典统计方法——零假设检验(Null hypothesis significance test,
+      NHST)却因难以理解而被部分研究者误用或滥用。有研究者提出使用贝叶斯因子(Bayes factor)作为一种替代和(或)补充的统计方法。贝叶斯因子是贝叶斯统计中用来进行模型比较和假设检验的重要方法,
+      其可以解读为对零假设 H 0 或者备择假设 H 1 的支持程度。其与NHST相比有如下优势：同时考虑 H 0 和 H 1 并可以用来支持 H 0 、不“严重”地倾向于反对 H 0
+      、可以监控证据强度的变化以及不受抽样计划的影响。目前, 贝叶斯因子能够很便捷地通过开放的统计软件JASP实现, 本文以贝叶斯 t 检验进行示范。贝叶斯因子的使用对心理学研究者来说具有重要的意义,
+      但使用时需要注意先验分布选择的合理性以及保持数据分析过程的透明与公开。
+  - key: guo2024modelcomparison
+    title: "认知建模中模型比较的方法"
+    authors: ["郭鸣谦", "潘晚坷", "Chuan-Peng Hu"]
+    year: 2024
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2024.01736"
+    abstract: >-
+      认知建模近年来在科学心理学获得广泛应用，而模型比较是认知建模中关键的一环：研究者需要通过模型比较来选择出最优模型，才能进行后续的假设检验或潜变量推断。模型比较不仅要考虑模型对数据的拟合（平衡过拟合与欠拟合），也需要考虑参数数据和数学形式的复杂度。然而，模型比较指标众多，纷繁复杂。将认知建模常用的模型比较的指标分为三大类，并介绍了其计算方法及优劣，包括拟合优度指标（包括均方误差、决定系数、ROC曲线等）、基于交叉验证的指标（包括AIC、DIC等）和基于边际似然的指标。结合正交Go
+      /No-Go范式下的模拟数据和真实数据，展示各指标在R语言中如何实现。在此基础上，探讨各指标的适用情境，介绍模型平均等模型比较的新思路。
+  - key: liu2019mpt
+    title: "多项式加工树模型在社会心理学中的应用"
+    authors: ["刘媛媛", "丁一", "彭凯平", "Chuan-Peng Hu"]
+    year: 2019
+    venue: "心理科学"
+    url: "https://doi.org/10.16719/j.cnki.1671-6981.20190224"
+    abstract: >-
+      多项式加工树(multinomial processing tree,
+      MPT)从理论模型出发,使用多项式模型来拟合行为数据并估计理论模型中各个加工过程发生的可能性。该模型能够有效分离和量化不同心理过程,被广泛应用于社会认知研究之中,如态度、刻板印象等。本文首先介绍该模型的基本原理及其实现,并以道德判断为例说明其在社会心理学中的最新应用。最后,总结其对社会心理学研究的意义,即可以作为一种方法提高研究的效度和精度,具有较高的实用价值,并指出其潜在不足。
+  - key: pan2025neuralinference
+    title: "神经模拟推断：基于神经网络和模拟推断的认知建模方法"
+    authors: ["潘晚坷", "Chuan-Peng Hu"]
+    year: 2025
+    venue: "心理科学"
+    url: "https://doi.org/10.16719/j.cnki.1671-6981.20250406"
+    abstract: >-
+      认知建模是量化和理解人类心智过程的重要方法,但目前该方法多集中于简单实验任务和数据结构。在试图构建复杂模型以解释复杂认知过程时,能否确定其似然并完成参数推断成为一项严峻的挑战。基于神经网络的模拟推断方法结合了模拟推断与分摊技术,无需计算似然函数,直接利用模拟数据进行参数推断并通过神经网络训练控制计算成本,可快速稳健地进行参数推断。该方法已成功应用于证据积累模型框架下的大规模数据、动态潜变量以及联合建模等场景,并开始扩展到强化学习和贝叶斯决策模型。未来的研究可以进一步验证神经模拟推断的有效性,运用该方法扩大认知模型的应用范围,推动理论与模型发展,增进对人类复杂认知加工规律的理解。
+  - key: chen2025decisionnetwork
+    title: "基于证据积累的认知决策神经网络模型"
+    authors: ["陈思羽", "潘晚坷", "Chuan-Peng Hu"]
+    year: 2025
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2025.2043"
+    abstract: >-
+      证据积累模型在反应时间建模领域已取得显著进展, 但该模型缺乏刺激编码等重要过程。结合人工神经网络, 研究者能够提取刺激特征并将其嵌入证据积累过程,
+      实现从刺激编码、认知加工到决策反应的全过程建模。基于证据积累的认知决策神经网络模型通常包含刺激加工、证据积累和决策判断三个模块,
+      其在多选项决策、时序刺激和神经激活模拟中展现了初步潜力。认知决策神经网络模型为模拟人类决策全过程提供了新途径, 未来可以与数字孪生脑等进行结合, 泛化到更复杂的决策情境, 推动对人类认知的深入理解。
+  - key: wang2026ddm
+    title: "漂移扩散模型的理论基础及其合理使用的路径"
+    authors: ["王琪惠", "任子伟", "Chuan-Peng Hu", "王益文"]
+    year: 2026
+    venue: "应用心理学"
+    url: "https://doi.org/10.12074/202601.00206"
+    abstract: >-
+      漂移扩散模型被广泛应用于不同领域的反应时分析。然而，当前文献缺少对 DDM 的数学模型、参数估计算法和工具及如何合理使用的系统阐述。本文首先回顾了 DDM 的数学基础——首次通过时间函数，强调 DDM
+      从统计模型到认知模型这一逻辑飞跃中的关键模型预设，简述 DDM 参数估计的算法及其软件实现；在此基础上强调模型预设对实验任务设计与参数解读的约束，并指出两种可能使用 DDM 的路径：严格使用标准 DDM
+      或者对其进行拓展。
+  - key: geng_promoting_2022
+    title: "Promoting computational psychiatry in China"
+    authors: ["Geng et al."]
+    year: 2022
+    venue: "Nature Human Behaviour"
+    url: "https://doi.org/10.1038/s41562-022-01328-4"
+    abstract: >-
+      Computational psychiatry holds promise for basic research and clinical practice in safeguarding mental health.
+      In this Comment, we discuss why China needs computational psychiatry, why its development in China will
+      benefit the field globally, and the challenges of promoting computational psychiatry in China and how to
+      tackle them.
+  - key: an_symptom_2021
+    title: "The symptom structure of posttraumatic stress disorder and co-morbid depression among college students with childhood abuse experience: A network analysis"
+    authors: ["Yuanyuan An", "Junyi Shi", "Chuan-Peng Hu", "Xinchun Wu"]
+    year: 2021
+    venue: "Journal of Affective Disorders"
+    url: "https://doi.org/10.1016/j.jad.2021.06.065"
+    abstract: >-
+      Background Posttraumatic stress disorder (PTSD) and depression are highly co-morbid among individuals with
+      childhood abuse history, while the mechanism of the co-morbidity is highly debated. This study sought to
+      extent the work among college students with network analysis, which is a novel method that sees the
+      co-morbidity from a symptom interacting perspective. Methods Data was collected from 476 college students who
+      were assessed to have childhood abuse history, PTSD and depression at the same time, using Childhood Trauma
+      Questionnaire- Short Form, PTSD Checklist for DSM-5 and The Center for Epidemiological Studies Depression. We
+      created a Graphical Gaussian Model (GGM) network to show associations between symptom pairs and a Directed
+      Acyclic Graph (DAG) to estimate potential casual relationships among symptoms. Results The GGM network was
+      reliably stable, feeling sad (Depression) and trouble experiencing positive feelings (PTSD) were the most
+      central nodes. Trouble experiencing positive feelings and several negative affect symptoms, sleep problems and
+      difficulty in concentrating were acting as important bridging nodes. The DAG network suggested the key
+      triggering roles of exaggerated startle (PTSD) and several re-experiencing symptoms. Limitations The study
+      used cross-sectional data and self-reported measures. Results from network analysis could be affected by scale
+      factors and contain spurious correlations. Conclusions In the childhood-abuse-related co-morbid structure,
+      several negative affect symptoms both in PTSD and depression have pivotal roles, hyper-arousal symptoms and
+      re-experiencing symptoms could trigger the co-morbid structure. Illustrating the strength and limitations of
+      network analysis, this study help target the potentially influential symptoms for better clinical
+      intervention.
+  - key: an_changes_2021
+    title: "Changes in the Network Structure of Post-traumatic Stress Disorder Symptoms Among Earthquake Exposed Adolescents in China: A 2-Year Longitudinal Study"
+    authors: ["Yuanyuan An", "Chuan-Peng Hu", "Jiaqi Zhao", "Yaru Chen", "Xinchun Wu"]
+    year: 2021
+    venue: "Child Psychiatry & Human Development"
+    url: "https://doi.org/10.1007/s10578-020-00995-6"
+    abstract: >-
+      Despite considerable studies focused on the symptoms of posttraumatic stress disorder (PTSD), little is
+      understood about how symptoms of PTSD naturalistically change over time. Using network analyses approaches,
+      the current study aimed to understand the nature of the association between PTSD symptoms at different time
+      points among adolescents who experienced an earthquake. This study enrolled 900 youth survivors who completed
+      3 assessments with the Child PTSD Symptom Scale at 1 year, 1.5 years, and 2 years after the Wenchuan
+      earthquake. A graphical Gaussian model (GGM) was used to investigate how symptom networks changed across these
+      time points and to identify the symptoms that were the most central within the network. Results from GGM
+      indicated that different symptoms were observed to have highest centrality at different time points. Feeling
+      distant or cut off from others, avoid thoughts and feelings about the trauma, and feeling irritable or having
+      angry outbursts appeared as the node with highest centrality at 1 year (T1), 1.5 years (T2), and 2 years (T3)
+      post-earthquake, respectively.
+  - key: chen_evaluation_2023
+    title: "Evaluation of Risk of Bias in Neuroimaging-Based Artificial Intelligence Models for Psychiatric Diagnosis: A Systematic Review"
+    authors: ["Chen et al."]
+    year: 2023
+    venue: "JAMA Network Open"
+    url: "https://doi.org/10.1001/jamanetworkopen.2023.1671"
+    abstract: >-
+      Importance Neuroimaging-based artificial intelligence (AI) diagnostic models have proliferated in psychiatry.
+      However, their clinical applicability and reporting quality (ie, feasibility) for clinical practice have not
+      been systematically evaluated. Objective To systematically assess the risk of bias (ROB) and reporting quality
+      of neuroimaging-based AI models for psychiatric diagnosis. Evidence Review PubMed was searched for
+      peer-reviewed, full-length articles published between January 1, 1990, and March 16, 2022. Studies aimed at
+      developing or validating neuroimaging-based AI models for clinical diagnosis of psychiatric disorders were
+      included. Reference lists were further searched for suitable original studies. Data extraction followed the
+      CHARMS (Checklist for Critical Appraisal and Data Extraction for Systematic Reviews of Prediction Modeling
+      Studies) and PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-analyses) guidelines. A
+      closed-loop cross-sequential design was used for quality control. The PROBAST (Prediction Model Risk of Bias
+      Assessment Tool) and modified CLEAR (Checklist for Evaluation of Image-Based Artificial Intelligence Reports)
+      benchmarks were used to systematically evaluate ROB and reporting quality. Findings A total of 517 studies
+      presenting 555 AI models were included and evaluated. Of these models, 461 (83.1%; 95% CI, 80.0%-86.2%) were
+      rated as having a high overall ROB based on the PROBAST. The ROB was particular high in the analysis domain,
+      including inadequate sample size (398 of 555 models [71.7%; 95% CI, 68.0%-75.6%]), poor model performance
+      examination (with 100% of models lacking calibration examination), and lack of handling data complexity (550
+      of 555 models [99.1%; 95% CI, 98.3%-99.9%]). None of the AI models was perceived to be applicable to clinical
+      practices. Overall reporting completeness (ie, number of reported items/number of total items) for the AI
+      models was 61.2% (95% CI, 60.6%-61.8%), and the completeness was poorest for the technical assessment domain
+      with 39.9% (95% CI, 38.8%-41.1%). Conclusions and Relevance This systematic review found that the clinical
+      applicability and feasibility of neuroimaging-based AI models for psychiatric diagnosis were challenged by a
+      high ROB and poor reporting quality. Particularly in the analysis domain, ROB in AI diagnostic models should
+      be addressed before clinical application.
+  - key: chen_sampling_2023
+    title: "Sampling inequalities affect generalization of neuroimaging-based diagnostic classifiers in psychiatry"
+    authors: ["Chen et al."]
+    year: 2023
+    venue: "BMC Medicine"
+    url: "https://doi.org/10.1186/s12916-023-02941-4"
+    abstract: >-
+      Background The development of machine learning models for aiding in the diagnosis of mental disorder is
+      recognized as a significant breakthrough in the field of psychiatry. However, clinical practice of such models
+      remains a challenge, with poor generalizability being a major limitation. Methods Here, we conducted a
+      pre-registered meta-research assessment on neuroimaging-based models in the psychiatric literature,
+      quantitatively examining global and regional sampling issues over recent decades, from a view that has been
+      relatively underexplored. A total of 476 studies ( n = 118,137) were included in the current assessment. Based
+      on these findings, we built a comprehensive 5-star rating system to quantitatively evaluate the quality of
+      existing machine learning models for psychiatric diagnoses. Results A global sampling inequality in these
+      models was revealed quantitatively (sampling Gini coefficient ( G ) = 0.81, p < .01), varying across different
+      countries (regions) (e.g., China, G = 0.47; the USA, G = 0.58; Germany, G = 0.78; the UK, G = 0.87).
+      Furthermore, the severity of this sampling inequality was significantly predicted by national economic levels
+      ( β = − 2.75, p < .001, R 2 adj = 0.40; r = − .84, 95% CI: − .41 to − .97), and was plausibly predictable for
+      model performance, with higher sampling inequality for reporting higher classification accuracy. Further
+      analyses showed that lack of independent testing (84.24% of models, 95% CI: 81.0–87.5%), improper
+      cross-validation (51.68% of models, 95% CI: 47.2–56.2%), and poor technical transparency (87.8% of models, 95%
+      CI: 84.9–90.8%)/availability (80.88% of models, 95% CI: 77.3–84.4%) are prevailing in current diagnostic
+      classifiers despite improvements over time. Relating to these observations, model performances were found
+      decreased in studies with independent cross-country sampling validations (all p < .001, BF 10 > 15). In light
+      of this, we proposed a purpose-built quantitative assessment checklist, which demonstrated that the overall
+      ratings of these models increased by publication year but were negatively associated with model performance.
+      Conclusions Together, improving sampling economic equality and hence the quality of machine learning models
+      may be a crucial facet to plausibly translating neuroimaging-based diagnostic classifiers into clinical
+      practice.
+  - key: rong_consistent_2024
+    title: "Consistent abnormal activity in the putamen by dopamine modulation in Parkinson’s disease: A resting-state neuroimaging meta-analysis"
+    authors: ["Danyan Rong", "Chuan-Peng Hu", "Jiaying Yang", "Zhiying Guo", "Weiguo Liu", "Miao Yu"]
+    year: 2024
+    venue: "Brain Research Bulletin"
+    url: "https://doi.org/10.1016/j.brainresbull.2024.110933"
+    abstract: >-
+      Objective This study aimed to elucidate brain areas mediated by oral anti-parkinsonian medicine that
+      consistently show abnormal resting-state activation in PD and to reveal their functional connectivity profiles
+      using meta-analytic approaches. Methods Searches of the PubMed, Web of Science databases identified 78
+      neuroimaging studies including PD OFF state (PD-OFF) versus (vs.) PD ON state (PD-ON) or PD-ON versus healthy
+      controls (HCs) or PD-OFF versus HCs data. Coordinate-based meta-analysis and functional meta-analytic
+      connectivity modeling (MACM) were performed using the activation likelihood estimation algorithm. Results
+      Brain activation in PD-OFF vs. PD-ON was significantly changed in the right putamen and left inferior parietal
+      lobule (IPL). Contrast analysis indicated that PD-OFF vs. HCs had more consistent activation in the right
+      paracentral lobule, right middle frontal gyrus, right thalamus, left superior parietal lobule and right
+      putamen, whereas PD-ON vs. HCs elicited more consistent activation in the bilateral middle temporal gyrus,
+      left occipital gyrus, right inferior frontal gyrus and right caudate. MACM revealed coactivation of the right
+      putamen in the direct contrast of PD-OFF vs. PD-ON. Subtraction analysis of significant coactivation clusters
+      for PD-OFF vs. PD-ON with the medium of HCs showed effects in the sensorimotor, top-down control, and visual
+      networks. By overlapping the MACM maps of the two analytical strategies, we demonstrated that the coactivated
+      brain region focused on the right putamen. Conclusions The convergence of local brain regions and
+      co-activation neural networks are involved the putamen, suggesting its potential as a specific imaging
+      biomarker to monitor treatment efficacy. Systematic review registration
+      [https://www.crd.york.ac.uk/PROSPERO/], identifier [CRD CRD42022304150].
+  - key: andres_replication_2024
+    title: "Replication study on the role of dopamine-dependent prefrontal reactivations in human extinction memory retrieval"
+    authors: ["Elena Andres", "Chuan-Peng Hu", "Anna M. V. Gerlicher", "Benjamin Meyer", "Oliver Tüscher", "Raffael Kalisch"]
+    year: 2024
+    venue: "Nature Communications"
+    url: "https://doi.org/10.1038/s41467-024-46936-y"
+    abstract: >-
+      Even after successful extinction, conditioned fear can return. Strengthening the consolidation of the
+      fear-inhibitory safety memory formed during extinction is one way to counteract return of fear. In a previous
+      study, we found that post-extinction L-DOPA administration improved extinction memory retrieval 24 h later.
+      Furthermore, spontaneous post-extinction reactivations of a neural activation pattern evoked in the
+      ventromedial prefrontal cortex (vmPFC) during extinction predicted extinction memory retrieval, L-DOPA
+      increased the number of these reactivations, and this mediated the effect of L-DOPA on extinction memory
+      retrieval. Here, we conducted a preregistered replication study of this work in healthy male participants. We
+      confirm that spontaneous post-extinction vmPFC reactivations predict extinction memory retrieval. This
+      predictive effect, however, was only observed 90 min after extinction, and was not statistically significant
+      at 45 min as in the discovery study. In contrast to our previous study, we find no evidence that L-DOPA
+      administration significantly enhances retrieval and that this is mediated by enhancement of the number of
+      vmPFC reactivations. However, additional non-preregistered analyses reveal a beneficial effect of L-DOPA on
+      extinction retrieval when controlling for the trait-like stable baseline levels of salivary alpha-amylase
+      enzymatic activity. Further, trait salivary alpha-amylase negatively predicts retrieval, and this effect is
+      reduced by L-DOPA treatment. Importantly, the latter findings result from non-preregistered analyses and thus
+      further investigation is needed.
+  - key: liu_dataset_2024
+    title: "Dataset on the effects of psychological care on depression and suicide ideation in underrepresented children"
+    authors: ["Liu et al."]
+    year: 2024
+    venue: "Scientific Data"
+    url: "https://doi.org/10.1038/s41597-024-03130-5"
+    abstract: >-
+      Massive increases in the risks of depressive disorders and the ensuing suicide have become the overarching
+      menace for children/adolescents. Despite global consensus to instigate psychological healthcare policy for
+      these children/adolescents, their effects remain largely unclear neither from a small amount of official data
+      nor from small-scale scientific studies. More importantly, in underprivileged children/adolescents in
+      lower-middle-economic-status countries/areas, the data collection may not be as equally accessible as in
+      developed countries/areas, thus resulting in underrepresented observations. To address these challenges, we
+      released a large-scale and multi-center cohort dataset (n = 249,772) showing the effects of primary
+      psychological healthcare on decreasing depression and suicidal ideation in these children/adolescents who were
+      underrepresented in previous studies or current healthcare systems, including unattended children/adolescents,
+      orphans, children/adolescents in especially difficult circumstances, and “left-behind” and “single-parenting”
+      children/adolescents. We provided all individual data recording the depressive symptoms and suicide ideation
+      that had been collected at baseline (Oct 2022) and half-year follow-up (May 2023) from practicing this
+      psychological healthcare system.
+  - key: li_implementation_2025
+    title: "Implementation of Primary Psychological Healthcare Policy to Address the Risk of Depression in Underprivileged Children and Adolescents, in the Entire Lower‐Middle‐Economic‐Status City of China: An Observational, Multicenter, and Single‐Arm Cohort Study"
+    authors: ["Li et al."]
+    year: 2025
+    venue: "Depression and Anxiety"
+    url: "https://doi.org/10.1155/da/5572365"
+    abstract: >-
+      Background: Given the historically high incidence of depressive disorders among children/adolescents, efforts
+      to implement universally accessible primary psychological health care policies have been undertaken globally.
+      However, the practical implementation and its association with depression risk reduction remain uncertain,
+      particularly for underprivileged children/adolescents who are underrepresented in the current system. Methods:
+      A large‐scale cohort of underprivileged children/adolescent population aged 6–18 was enrolled ( n = 290,239).
+      Subgroups with specific underprivileged conditions were identified, including de facto unattended
+      children/adolescents (dfUCA), orphans, and children/adolescents facing especially difficult circumstances,
+      “left‐behind” and “single‐parent” children/adolescents. A subgroup of matched typically developing individuals
+      was also included. These subgroups underwent longitudinal assessments for the incidence of identifying
+      depression on Oct 30, 2022 (baseline, before implementing primary psychological health care policy), May 21,
+      2023 (half year follow‐up), and Oct 29, 2023 (1‐year follow‐up), respectively. Results: At baseline, nearly
+      twice as high incidence of depression was found in the underprivileged group (13.9%, 95% confidence interval
+      [CI]: 13.7–14.1) as in the control group (7.5%, 7.2–7.7). After the implementation of the primary
+      psychological policy, at the half year follow‐up, a notable decrease in the incidence of depression was
+      observed in both the underprivileged group (5.8%, relative risk reduction (RRR) = 51.6%, 51.5–51.7, p < 0.001)
+      and the typically developing group (4.0%, RRR = 34.5%, 27.9–41.0, p < 0.001), particularly among orphan girls
+      aged 12–18. The observed changes in depression incidence across all underprivileged populations were
+      statistically noninferior compared to the typically developing group (all p < 0.001). At the 1‐year follow‐up,
+      the observed benefits were consistent across all subgroups when compared to baseline. The average expenditure
+      per child/adolescent was $1.6 in implementing such a health care policy. Conclusions: Implementing the primary
+      psychological health care policy is associated with a reduction in the citywide risk of depression among
+      underprivileged children/adolescents in low–middle‐income areas.
+  - key: andres_ventral_2026
+    title: "A ventral striatal learning signal reflecting individual differences in the success of fear extinction"
+    authors: ["Elena Andres", "Chuan-Peng Hu", "Anna M. V. Gerlicher", "Oliver Tüscher", "Raffael Kalisch"]
+    year: 2026
+    venue: "Molecular Psychiatry"
+    url: "https://doi.org/10.1038/s41380-026-03565-9"
+    abstract: >-
+      Individual differences in fear extinction learning are centrally involved in anxiety vulnerability. We here
+      investigate individual extinction differences using a model-free, data-driven approach, by applying Latent
+      Class Growth Modeling (LCGM) to four in-house data sets from altogether N = 234 healthy male participants.
+      This revealed two distinct trajectory classes: fast extinguishers and slow extinguishers. This pattern was
+      replicated in two independent public data sets (total N = 275, female and male). In a subset of the in-house
+      samples with functional magnetic resonance imaging (fMRI) data (n = 122 males), we investigated the neural
+      correlates of class membership, focusing on the ventral striatum (VS), a key area previously implicated in
+      encoding extinction prediction errors (EPE). We found that fast extinguishers exhibited VS activity at the
+      time of unconditioned stimulus omission early in extinction, consistent with an EPE signal, whereas this
+      signal only appeared late in extinction in slow extinguishers. These findings suggest that extinction success
+      is shaped by how the VS learns safety.
+  - key: lyu_beyond_2020
+    title: "Beyond psychology: prevalence of p value and confidence interval misinterpretation across different fields"
+    authors: ["Xiao-Kang Lyu", "Yuepei Xu", "Xiao-Fan Zhao", "Xi-Nian Zuo", "Chuan-Peng Hu"]
+    year: 2020
+    venue: "Journal of Pacific Rim Psychology"
+    url: "https://doi.org/10.1017/prp.2019.28"
+    abstract: >-
+      P values and confidence intervals (CIs) are the most widely used statistical indices in scientific literature.
+      Several surveys have revealed that these two indices are generally misunderstood. However, existing surveys on
+      this subject fall under psychology and biomedical research, and data from other disciplines are rare.
+      Moreover, the confidence of researchers when constructing judgments remains unclear. To fill this research
+      gap, we surveyed 1,479 researchers and students from different fields in China. Results reveal that for
+      significant (i.e., p < .05, CI does not include zero) and non-significant (i.e., p > .05, CI includes zero)
+      conditions, most respondents, regardless of academic degrees, research fields and stages of career, could not
+      interpret p values and CIs accurately. Moreover, the majority were confident about their (inaccurate)
+      judgements (see osf.io/mcu9q/ for raw data, materials, and supplementary analyses). Therefore, as
+      misinterpretations of p values and CIs prevail in the whole scientific community, there is a need for better
+      statistical training in science.
+  - key: jin_chinese_2023
+    title: "The Chinese Open Science Network (COSN): Building an Open Science Community From Scratch"
+    authors: ["Jin et al."]
+    year: 2023
+    venue: "Advances in Methods and Practices in Psychological Science"
+    url: "https://doi.org/10.1177/25152459221144986"
+    abstract: >-
+      Open Science is becoming a mainstream scientific ideology in psychology and related fields. However,
+      researchers, especially early-career researchers (ECRs) in developing countries, are facing significant
+      hurdles in engaging in Open Science and moving it forward. In China, various societal and cultural factors
+      discourage ECRs from participating in Open Science, such as the lack of dedicated communication channels and
+      the norm of modesty. To make the voice of Open Science heard by Chinese-speaking ECRs and scholars at large,
+      the Chinese Open Science Network (COSN) was initiated in 2016. With its core values being grassroots-oriented,
+      diversity, and inclusivity, COSN has grown from a small Open Science interest group to a recognized network
+      both in the Chinese-speaking research community and the international Open Science community. So far, COSN has
+      organized three in-person workshops, 12 tutorials, 48 talks, and 55 journal club sessions and translated 15
+      Open Science-related articles and blogs from English to Chinese. Currently, the main social media account of
+      COSN (i.e., the WeChat Official Account) has more than 23,000 subscribers, and more than 1,000
+      researchers/students actively participate in the discussions on Open Science. In this article, we share our
+      experience in building such a network to encourage ECRs in developing countries to start their own Open
+      Science initiatives and engage in the global Open Science movement. We foresee great collaborative efforts of
+      COSN together with all other local and international networks to further accelerate the Open Science movement.
+  - key: botvinik-nezer_variability_2020
+    title: "Variability in the analysis of a single neuroimaging dataset by many teams"
+    authors: ["Botvinik-Nezer et al."]
+    year: 2020
+    venue: "Nature"
+    url: "https://doi.org/10.1038/s41586-020-2314-9"
+    abstract: >-
+      Data analysis workflows in many scientific domains have become increasingly complex and flexible. Here we
+      assess the effect of this flexibility on the results of functional magnetic resonance imaging by asking 70
+      independent teams to analyse the same dataset, testing the same 9 ex-ante hypotheses1. The flexibility of
+      analytical approaches is exemplified by the fact that no two teams chose identical workflows to analyse the
+      data. This flexibility resulted in sizeable variation in the results of hypothesis tests, even for teams whose
+      statistical maps were highly correlated at intermediate stages of the analysis pipeline. Variation in reported
+      results was related to several aspects of analysis methodology. Notably, a meta-analytical approach that
+      aggregated information across teams yielded a significant consensus in activated regions. Furthermore,
+      prediction markets of researchers in the field revealed an overestimation of the likelihood of significant
+      findings, even by researchers with direct knowledge of the dataset2–5. Our findings show that analytical
+      flexibility can have substantial effects on scientific conclusions, and identify factors that may be related
+      to variability in the analysis of functional magnetic resonance imaging. The results emphasize the importance
+      of validating and sharing complex analysis workflows, and demonstrate the need for performing and reporting
+      multiple analyses of the same data. Potential approaches that could be used to mitigate issues related to
+      analytical variability are discussed.
+  - key: xu_evaluating_2022
+    title: "Evaluating Nil Effect in Psychological Research: A Practical Primer"
+    authors: ["Yue-Pei Xu", "Chun-Lei Lu", "Jun Wang", "Qiong-Ya Song", "Bin-Bin Jia", "Chuan-Peng Hu"]
+    year: 2022
+    venue: "Chinese Journal of Applied Psychology"
+    url: "http://www.appliedpsy.cn/CN/abstract/abstract331.shtml"
+    abstract: >-
+      In psychological research, researchers may need to provide evidence for the non-existence of effects (i.e.,
+      nil effect). However, the most widely used statistical inference framework in psychology, the null hypothesis
+      significance test (NHST), cannot provide evidence for nil effects. In other words, a non-significant p-value
+      (e.g., p> .05) cannot be interpreted as evidence that supports the nil hypothesis. As a result, in practice,
+      researchers either avoid interpreting the non-significant results, or mis-interpret the non-significant
+      results as evidence for the nil hypothesis. Here we introduced three methods that can evaluate nil effects,
+      the equivalence test, Bayesian estimation, and Bayesian factor (BF), to Chinese researchers. We illustrated
+      how to apply these methods to real psychological data using two open datasets. This primer may help Chinese
+      researchers to improve their statistical inference for non-significant results.
+  - key: liu_standardized_2021
+    title: "A standardized checklist on meta-analysis reporting in the open science era"
+    authors: ["Liu et al."]
+    year: 2021
+    venue: "SCIENTIA SINICA Vitae"
+    url: "https://doi.org/10.1360/ssv-2021-0009"
+    abstract: >-
+      荟萃分析(又称元分析)以量化方式综合实证研究结果, 是积累整合证据并推进基础与应用研究的重要工具. 在开放式科学这种新型研究实践下, 荟萃分析是整合开放数据、进行科学推断的重要手段. 但荟萃分析的过程繁复、方法多样,
+      其执行上的严谨性对荟萃分析质量影响较大, 因此报告的透明性和开放性对其结果的可重复性尤为重要. 为了解中文荟萃分析报告规范性的现状, 让更多研究者了解荟萃分析报告的规范性与透明性, 提升荟萃分析报告的质量,
+      本文以国际学界广泛使用的系统综述和荟萃分析优先报告条目(Preferred Reporting Items for Systematic reviews and Meta-Analyses,
+      PRISMA)以及开放式科学理念为基础, 结合基于效应量的荟萃分析报告特点, 拟定《开放与可重复荟萃分析的报告清单》(Preferred Reporting Items for Open and Reproducible
+      Meta-analysis, PRIOR-MA), 并以心理学中的荟萃分析为例, 对近五年国内发表的68篇中文荟萃分析的方法和结果部分进行回顾. 基于结果, 本文建议荟萃分析报告需要在以下方面进一步加强其开放性与透明性:
+      文献搜索的时间及限制、研究筛选和数据收集过程的细节、文章筛选的流程图、效应量转换的细节、单个研究偏倚状况的评估等. 本文为开放式荟萃分析提供了一个较为全面的报告清单(PRIOR-MA), 为未来荟萃分析研究提供了参考.
+  - key: buchanan_psychological_2023
+    title: "The Psychological Science Accelerator’s COVID-19 rapid-response dataset"
+    authors: ["Buchanan et al."]
+    year: 2023
+    venue: "Scientific Data"
+    url: "https://doi.org/10.1038/s41597-022-01811-7"
+    abstract: >-
+      In response to the COVID-19 pandemic, the Psychological Science Accelerator coordinated three large-scale
+      psychological studies to examine the effects of loss-gain framing, cognitive reappraisals, and autonomy
+      framing manipulations on behavioral intentions and affective measures. The data collected (April to October
+      2020) included specific measures for each experimental study, a general questionnaire examining health
+      prevention behaviors and COVID-19 experience, geographical and cultural context characterization, and
+      demographic information for each participant. Each participant started the study with the same general
+      questions and then was randomized to complete either one longer experiment or two shorter experiments. Data
+      were provided by 73,223 participants with varying completion rates. Participants completed the survey from 111
+      geopolitical regions in 44 unique languages/dialects. The anonymized dataset described here is provided in
+      both raw and processed formats to facilitate re-use and further analyses. The dataset offers secondary
+      analytic opportunities to explore coping, framing, and self-determination across a diverse, global sample
+      obtained at the onset of the COVID-19 pandemic, which can be merged with other time-sampled or geographic
+      data.
+  - key: chen_engaging_2023
+    title: "Engaging the open science framework in quantifying and tracing scientists’ research credits"
+    authors: ["Chen et al."]
+    year: 2023
+    venue: "Frontiers in Integrative Neuroscience"
+    url: "https://doi.org/10.3389/fnint.2022.1028986"
+    abstract: >-
+      Preface illustration. The "first-last-author-credit" hierarchy has long been dominated in the scientific
+      incentive system despite intensive calling for contribution-based credits (author contribution statement). In
+      the scientific communities, senior researchers would still make a decision to recommend one's promotion based
+      on first and last positions in authorship rather than their contributions. Similarly, in the job market,
+      institutions would acknowledge one's credit by positions in authorship in a study for faculty recruitment,
+      while overlooking the author contribution statement at the end of studies. Thus, the current authorship system
+      has brought on the risks underlying authorship disputes and race/gender inequalities in credit allocation
+      heavily, especially for early career researchers and female scientists. In addition, this is one of the major
+      barriers to extend teamwork and academic collaboration. On the contrary, scrambling for first and last
+      positions leads to prominent credit inflation-that is to be observed-the number of co-first and
+      co-corresponding authors has been increasing dramatically. Thus, we shall propose a new contributionship to
+      acknowledge the author's credit for an open science and quantitative framework to tackle these issues. Credit:
+      ZC and XRL.
+  - key: ghai_big-team_2024
+    title: "Big-team science does not guarantee generalizability"
+    authors: ["Sakshi Ghai", "Patrick S. Forscher", "Chuan-Peng Hu"]
+    year: 2024
+    venue: "Nature Human Behaviour"
+    url: "https://doi.org/10.1038/s41562-024-01902-y"
+    abstract: >-
+      Behavioral science is overly focused on a small subset of the global population. This leads to a
+      “generalizability problem” because the degree to which behavioral science theories adequately capture the
+      psychology of populations outside this small subset is unknown. “Big team science” projects, which involve
+      huge teams of collaborators from research labs all over the world that run participants using a common
+      protocol1, have been heralded as a solution to this “generalizability problem” because they provide a way for
+      researchers to recruit participants from many regions rather than just one. Here we evaluate the adequacy of
+      one such big team science project which claimed the “globalizability” of temporal discounting, the phenomenon
+      in which the subjective value of deferred rewards is smaller than immediate rewards2. Although the project
+      recruited 171 researchers from 109 institutions, and 13629 research participants speaking 40 languages across
+      61 countries, we argue that relying solely on the typical big team methodology created an "illusion of
+      generalizability", leading authors to overestimate the extent to which research findings can be applied
+      globally. We found that, across low-, middle-, and high-income countries, samples were all similarly young,
+      well-educated, urban, digitally-connected, and the authors were largely concentrated in the Global North. This
+      homogeneity belies the heterogeneity present within each country3,4. We argue that researchers using big team
+      science methods should more closely attend to how their methods include or exclude underrepresented
+      populations, thereby avoiding the “illusion of generalizability”.
+  - key: singh_unified_2024
+    title: "A unified approach to demographic data collection for research with young children across diverse cultures."
+    authors: ["Singh et al."]
+    year: 2024
+    venue: "Developmental Psychology"
+    url: "https://doi.org/10.1037/dev0001623"
+    abstract: >-
+      Culture is a key determinant of children’s development both in its own right and as a measure of
+      generalizability of developmental phenomena. Studying the role of culture in development requires information
+      about participants’ demographic backgrounds. However, both reporting and treatment of demographic data are
+      limited and inconsistent in child development research. A barrier to reporting demographic data in a
+      consistent fashion is that no standardized tool currently exists to collect these data. Variation in cultural
+      expectations, family structures, and life circumstances across communities make the creation of a unifying
+      instrument challenging. Here, we present a framework to standardize demographic reporting for early child
+      development (birth to 3 years of age), focusing on six core sociodemographic construct categories: biological
+      information, gestational status, health status, community of descent, caregiving environment, and
+      socioeconomic status. For each category, we discuss potential constructs and measurement items and provide
+      guidance for their use and adaptation to diverse contexts. These items are stored in an open repository of
+      context-adapted questionnaires that provide a consistent approach to obtaining and reporting demographic
+      information so that these data can be archived and shared in a more standardized format. (PsycInfo Database
+      Record (c) 2023 APA, all rights reserved)
+  - key: levitis_centering_2021
+    title: "Centering inclusivity in the design of online conferences—An OHBM–Open Science perspective"
+    authors: ["Levitis et al."]
+    year: 2021
+    venue: "GigaScience"
+    url: "https://doi.org/10.1093/gigascience/giab051"
+    abstract: >-
+      As the global health crisis unfolded, many academic conferences moved online in 2020. This move has been
+      hailed as a positive step towards inclusivity in its attenuation of economic, physical, and legal barriers and
+      effectively enabled many individuals from groups that have traditionally been underrepresented to join and
+      participate. A number of studies have outlined how moving online made it possible to gather a more global
+      community and has increased opportunities for individuals with various constraints, e.g., caregiving
+      responsibilities. Yet, the mere existence of online conferences is no guarantee that everyone can attend and
+      participate meaningfully. In fact, many elements of an online conference are still significant barriers to
+      truly diverse participation: the tools used can be inaccessible for some individuals; the scheduling choices
+      can favour some geographical locations; the set-up of the conference can provide more visibility to
+      well-established researchers and reduce opportunities for early-career researchers. While acknowledging the
+      benefits of an online setting, especially for individuals who have traditionally been underrepresented or
+      excluded, we recognize that fostering social justice requires inclusivity to actively be centered in every
+      aspect of online conference design. Here, we draw from the literature and from our own experiences to identify
+      practices that purposefully encourage a diverse community to attend, participate in, and lead online
+      conferences. Reflecting on how to design more inclusive online events is especially important as multiple
+      scientific organizations have announced that they will continue offering an online version of their event when
+      in-person conferences can resume.
+  - key: liu_sample_2024
+    title: "Sample representativeness in psychological and brain science research"
+    authors: ["Weibiao Liu", "Zhiyi Chen", "Chuan-Peng Hu"]
+    year: 2024
+    venue: "Chinese Science Bulletin"
+    url: "https://doi.org/10.1360/tb-2024-0322"
+    abstract: >-
+      Psychological and brain science explore human behavior and the human brain by studying volunteers who
+      participate in these studies, and the generalizability of findings in these fields largely depends on the
+      representativeness of samples. However, the representativeness of samples in psychological and neuroscience
+      research has long been criticized. There are two main problems with current research: (1) Lack of sample
+      information. Most studies report only the gender/sex, age, and country of the subjects, while important
+      information such as race/ethnicity, education level, and socio-economic status of the subjects is rarely
+      reported. Moreover, this situation has not changed significantly over time; (2) The information provided
+      suggests that the current sample is not sufficiently representative: there are more female participants than
+      male participants, and they are concentrated in the Western, young, and highly educated populations, while
+      middle-aged and older people, people with lower education levels, and low-income groups are less concerned by
+      researchers. Asian, Black/African American and Hispanic/Latino populations also receive less attention. From a
+      national perspective, populations in Asian, African, and Latin American countries are less represented in
+      psychological and neuroscience research. The above two major problems may be mainly due to the following
+      reasons: convenience sampling method as the main sampling method; European and American researchers have led
+      the research in psychological and brain science; neglect of the influence of culture and various demographic
+      factors as a whole; researchers themselves have biases. Changing this situation will require the combined
+      efforts of researchers, academic organisations, journal editors and funders. Improving the representativeness
+      of samples will help to apply the scientific knowledge of psychological and brain science to a wider range of
+      groups, thereby promoting the building of a community with a shared future for humanity.
+  - key: bannier_open_2021
+    title: "The Open Brain Consent: Informing research participants and obtaining consent to share brain imaging data"
+    authors: ["Bannier et al."]
+    year: 2021
+    venue: "Human Brain Mapping"
+    url: "https://doi.org/10.1002/hbm.25351"
+    abstract: >-
+      Having the means to share research data openly is essential to modern science. For human research, a key
+      aspect in this endeavor is obtaining consent from participants, not just to take part in a study, which is a
+      basic ethical principle, but also to share their data with the scientific community. To ensure that the
+      participants' privacy is respected, national and/or supranational regulations and laws are in place. It is,
+      however, not always clear to researchers what the implications of those are, nor how to comply with them. The
+      Open Brain Consent ( https://open-brain-consent.readthedocs.io ) is an international initiative that aims to
+      provide researchers in the brain imaging community with information about data sharing options and tools. We
+      present here a short history of this project and its latest developments, and share pointers to consent forms,
+      including a template consent form that is compliant with the EU general data protection regulation. We also
+      share pointers to an associated data user agreement that is not only useful in the EU context, but also for
+      any researchers dealing with personal (clinical) data elsewhere.
+  - key: ghai_manifesto_2025
+    title: "A manifesto for a globally diverse, equitable, and inclusive open science"
+    authors: ["Ghai et al."]
+    year: 2025
+    venue: "Communications Psychology"
+    url: "https://doi.org/10.1038/s44271-024-00179-1"
+    abstract: >-
+      The field of psychology has rapidly transformed its open science practices in recent years. Yet there has been
+      limited progress in integrating principles of diversity, equity and inclusion. In this Perspective, we raise
+      the spectre of Questionable Generalisability Practices and the issue of MASKing (Making Assumptions based on
+      Skewed Knowledge), calling for more responsible practices in generalising study findings and co-authorship to
+      promote global equity in knowledge production. To drive change, researchers must target all four key
+      components of the research process: design, reporting, generalisation, and evaluation. Additionally,
+      macro-level geopolitical factors must be considered to move towards a robust behavioural science that is truly
+      inclusive, representing the voices and experiences of the majority world (i.e., low-and-middle-income
+      countries).
+  - key: chuan-peng_open_2025
+    title: "Open Science in the Developing World: A Collection of Practical Guides for Researchers in Developing Countries"
+    authors: ["Hu et al."]
+    year: 2025
+    venue: "Advances in Methods and Practices in Psychological Science"
+    url: "https://doi.org/10.1177/25152459251357565"
+    abstract: >-
+      Over the past decade, the open-science movement has transformed the research landscape, although its impact
+      has largely been confined to developed countries. Recently, researchers from developing countries have called
+      for a redesign of open science to better align with their unique contexts. However, raising awareness alone is
+      insufficient—practical actions are required to drive meaningful and inclusive change. In this work, we analyze
+      the opportunities offered by the open-science movement and explore the macro- and micro-level barriers
+      researchers in developing countries face when engaging with these practices. Drawing on these insights and
+      aiming to inspire researchers in developing regions or other resource-constrained contexts to embrace
+      open-science practices, we offer a four-level guide for gradual engagement: (a) foundation, using open
+      resources to build a solid foundation for rigorous research; (b) growth, adopting low-cost, easily
+      implementable practices; (c) community, contributing to open-science communities through actionable steps; and
+      (d) leadership, taking on leadership roles or forming local communities to foster cultural change. We further
+      discuss potential pitfalls of the current open-science practices and call for readaptation of these practices
+      in developing countries’ settings. We conclude by outlining concrete recommendations for future action.
+  - key: yue_profiling_2026
+    title: "Profiling the Chinese Participants in Psychological Science: Non-WEIRD but Not Representative"
+    authors: ["Lei Yue", "Weiwei Zhang", "Chunxiao Wang", "Xi-Nian Zuo", "Chuan-Peng Hu"]
+    year: 2026
+    venue: "Advances in Methods and Practices in Psychological Science"
+    url: "https://osf.io/j8xgf"
+    abstract: >-
+      Psychological science aims at understanding the human mind and behavior, but it primarily relies on
+      participants from Western, Educated, Industrialized, Rich, and Democratic regions, i.e., the WEIRD problem.
+      This lack of diversity and representativeness of participants compromises the generalizability of
+      psychological science. To address this issue, large-scale international collaborative projects have been
+      initiated, and more data have been collected from non-WEIRD regions. However, it is unknown whether
+      participants from non-WEIRD regions can represent their local population. In this preregistered report, we
+      depicted the demographic profile of Chinese participants reported in 1, 000 empirical studies (n = 554, 794)
+      published in five mainstream Chinese psychological journals and in 27 large-scale international collaborative
+      projects (n = 29, 006, accounting for 2.12% of all participants). We found that age and sex were the most
+      reported demographic variables, and other aspects of participants were less reported. The available
+      demographic information revealed that Chinese participants were not representative of the population: most
+      were young and well-educated people from east coast provinces (with the exception of Hubei province, which is
+      located in central China). The demographic profile of Chinese participants in psychology is similar to their
+      counterparts in many other countries and regions, suggesting the globalization of young and highly educated
+      participants in psychological science. Together, our findings indicate that problems of representativeness are
+      deeply entrenched in global psychological science and require coordinated cross-sector efforts.
+  - key: lyu_p-value_2018
+    title: "P-Value, Confidence Intervals, and Statistical Inference: A New Dataset of Misinterpretation"
+    authors: ["Ziyang Lyu", "Kaiping Peng", "Chuan-Peng Hu"]
+    year: 2018
+    venue: "Frontiers in Psychology"
+    url: "https://doi.org/10.3389/fpsyg.2018.00868"
+    # no abstract: no published abstract; author approved hiding it
+  - key: wang2021nonsignificant
+    title: "解读不显著结果：基于500个实证研究的量化分析"
+    authors: ["王珺 et al."]
+    year: 2021
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2021.00381"
+    abstract: >-
+      不显著结果(如, p > 0.05)在心理学研究中十分常见, 且容易被误解为接受零假设的证据,
+      并可能导致分组匹配研究的错误推断或者忽视被小样本的不显著结果掩盖的真实效应。但国内目前尚无实证研究对不显著结果的普遍性及其解读进行调查。本研究调查500篇中文心理学实证研究,
+      统计其摘要中出现与不显著结果相关的阴性陈述的频率, 判断并统计基于阴性陈述的推断准确性, 并使用贝叶斯因子对不显著结果中包含t值的研究进行重新评估。结果表明, 36%的摘要提及不显著结果, 共包含236个阴性陈述。其中,
+      41%的阴性陈述对不显著结果的解读出现偏差(如, 解读为支持了零假设)。对包含t值的研究进行贝叶斯因子分析, 结果显示仅有5.1%的不显著结果可以提供强证据支持零假设(BF01 >
+      10)。与先前对国际心理学期刊的调查结果相比(32%的摘要包含阴性陈述; 72%的阴性陈述对不显著结果的解读错误), 中文心理学期刊中报告不显著结果的比例更高,
+      且对不显著结果解读错误的比例更低。但国内研究者仍需进一步加强对不显著结果的认识, 推广适于评估不显著结果的统计方法。
+  - key: zhao2024preregistration
+    title: "心理学研究中预注册的现状、挑战与建议"
+    authors: ["赵加伟", "夏涛", "Chuan-Peng Hu"]
+    year: 2024
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2024.00715"
+    abstract: >-
+      为应对心理学可重复性危机，心理学研究者发起了预注册和注册报告的新型研究实践。近年来逐渐成为心理学国际期刊以及综合类期刊所推荐的研究发表形式之一。预注册主要存在三种类型：1）未经同行评审的预注册；2）经过同行评审的注册报告；3）以及重复先前研究的注册重复报告。研究表明，一方面预注册中的注册报告有助于解决出版偏倚，并且不存在研究者所担心的遏制了研究的创新性等问题。另一方面值得注意的是，未经同行评审的预注册质量参差不齐，甚至变得形式主义，并未能解决出版偏倚、p-Hacking
+      等问题。在此基础上，本文总结预注册模版和注册报告评审流程，以及综述预注册现状、争议及有效性，和预注册所面临的挑战，以期为国内心理学领域同行采用注册报告提供参考。
+  - key: wang2019effectci
+    title: "效应量置信区间的原理及其实现"
+    authors: ["王珺", "宋琼雅", "许岳培", "贾彬彬", "Chuan-Peng Hu"]
+    year: 2019
+    venue: "心理技术与应用"
+    url: "https://doi.org/10.16842/j.cnki.issn2095-5588.2019.05.003"
+    abstract: >-
+      在心理学可重复危机的背景之下，报告效应量及其置信区间正逐渐成为主流心理学界所要求的新标准，但是研究者可能对效应量的置信区间缺乏足够的理解。为增强研究者对效应量置信区间的理解及应用，本文介绍了心理学研究中最常用的效应量指标——Cohen's
+      d与η 2 ——置信区间的基本原理，即在备择假设(H1)为真时，需要通过迭代估计的方式来估计相应非中心分布的非中心分布参数，从而构建Cohen's d与η 2 的置信区间。其中Cohen's d对应的是非中心t分布；而η
+      2 对应的则是非中心F分布。使用现有的计算机程序，能够对Cohens d与η2的置信区间进行计算，例如
+      R与JASP，本文对此进行了分别展示。报告效应量置信区间不仅有助于研究者更好地进行统计推断，也有利于整个科学界知识的积累，因此本文介绍的方法对研究者具有十分重要的意义。
+  - key: hu2016reproducibility
+    title: "心理学研究中的可重复性问题：从危机到契机"
+    authors: ["Chuan-Peng Hu", "王非", "过继成思", "宋梦迪", "隋洁", "彭凯平"]
+    year: 2016
+    venue: "心理科学进展"
+    url: "https://doi.org/10.3724/sp.j.1042.2016.01504"
+    abstract: >-
+      可重复性问题是当前科学界面临的共同问题。最近, 心理学研究领域的可重复性问题也受到广泛关 注, 引起了研究者的积极讨论与探索。通过对 2008 年发表的 100 项研究结果进行大规模重复实验, 研究者发 现,
+      心理学研究的成功重复率约为 39%, 但该研究仍然存在着巨大的争议, 不同的研究者对其结果的解读不 尽相同。针对可重复性问题, 研究者通过数据模拟、元分析以及调查等多种方法来分析和探索其原因, 这些研 究表明,
+      可重复性问题本质上可能是发表的研究假阳性过高, 可疑研究操作是假阳性过高的直接原因, 而出 版偏见和过度依赖虚无假设检验则是更加深层的原因。面对可重复性问题, 研究者从统计方法和研究实践两 个方面提出了相应的解决方案,
+      这些方法与实践正在成为心理学研究的新标准。然而, 要解决可重复性问题, 还需要心理学研究领域的多方参与, 尤其是在政策上鼓励公开、透明和开放的研究取向, 避免出版偏见。心理 学研究者为解决可重复性问题做出的努力,
+      不仅会加强心理学研究的可靠性, 也为其他学科解决可重复问题 提供了借鉴, 推动科学界可重复问题的解决。
+  - key: zhu2026reliability
+    title: "认知任务的测量信度:进展与前景"
+    authors: ["朱芃芃", "刘铮", "康春花", "Chuan-Peng Hu"]
+    year: 2026
+    venue: "科学通报"
+    url: "https://doi.org/10.1360/csb-2025-0551"
+    abstract: >-
+      认知任务(cognitive
+      tasks)是研究人类认知过程的核心工具，广泛应用于认知科学与神经科学等领域。随着个体化研究的兴起，认知任务在测量个体差异方面的应用日益增多，其测量信度问题也逐渐引起关注。近年研究发现，一些在群体层面呈现稳定实验效应的任务，在个体层面的信度却表现不佳，形成所谓的“信度悖论”。深入分析表明，该问题主要源于两方面挑战：其一，构念效度不足，任务指标未能有效反映个体在潜在认知能力或过程上的差异；其二，传统信度估计方法难以适应认知任务所呈现的层级结构数据。前者强调需提升任务指标对潜在认知能力或过程的测量效度，后者则表明亟需发展更契合数据结构的信度评估方法。近年来，研究者使用基于置换检验的分半信度、内相关系数(ICC)等方法作为认知任务的信度估计方法，但关于如何选取能稳定反映潜在认知能力或过程的指标，仍有待深入探索。要提升认知任务的信度，仍需在构念效度提升、测量误差控制、统计建模优化及测量模型创新等方面开展系统研究。
+  - key: wei2025openscience
+    title: "中国体育与运动领域实施开放科学的思考：理论框架与实践路径"
+    authors: ["魏高峡", "盖力锟", "Chuan-Peng Hu", "林萱"]
+    year: 2025
+    venue: "武汉体育学院学报"
+    url: "https://doi.org/10.15930/j.cnki.wtxb.2025.11.007"
+    abstract: >-
+      开放科学的核心在于打破数据与信息壁垒，促使科研成果得以透明共享，从而降低重复研究、提高结果复现性并加速科学发现。体育与运动科学作为多学科交叉领域，面临研究复现性不足与数据治理双重挑战。基于数据共享、协作网络、伦理管理和成果转化的“开放科学四维模块化建设框架”,倡导在竞技体育与群众体育领域实施开放科学思想下的“双轨制分级开放策略”(竞技体育有限开放/群众体育全面开放),提出了在不同研究阶段开展开放科学下的主要任务和目标，发展竞技体育与群众体育相互促进的开放科学双赢模式，在预注册、数据共享、代码共享、预印本、开放科学协作会议、同行共同体建设以及资源协作与计算平台的应用等环节，构建完整的开放科学实践体系，系统揭示开放科学在提升研究透明度、加速健康干预方案研发等方面的实践价值。

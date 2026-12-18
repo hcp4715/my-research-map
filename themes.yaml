@@ -1,44 +1,17 @@
-# Your themes: the groups you see your work in. Name them yourself; every paper in papers.yaml goes
-# into exactly one theme. Two to six themes read best. List related themes next to each other: the
-# map places them in this order around a ring.
-#
-#   name     the theme's name, shown on the map
-#   color    optional; a default color is used if you leave it out
-#   papers   the keys of its papers (from papers.yaml)
-#   also     optional, with layout: overlap only: papers from another theme that belong here too
-#
-# layout: bubbles (the default) draws each theme as its own bubble.
-#         overlap draws two or three themes as overlapping circles. A paper listed under also: of a
-#         second theme sits where the two circles overlap; its home theme (where it is under papers:)
-#         sets its color. See examples/overlap-themes.yaml.
-# timeline: switch (the default): Map and Timeline links swap the two views.
-#           beside: on a wide screen, the map and the timeline sit side by side.
+# Four themes for the research map. With layout: bubbles, each paper belongs to exactly one theme.
 layout: bubbles
 timeline: switch
 
 themes:
-  - name: Survey methods
+  - name: "Self & Social Cognition"
     color: '#0b4f6c'
-    papers: [placeholder2026satisficing, placeholder2025weighting, placeholder2024nonresponse, placeholder2023list,
-             placeholder2021mode, placeholder2019attention, placeholder2017panel, placeholder2015social]
-  - name: Elections and turnout
+    papers: [hu_good_2020, liu_questionnaire_2020, jones_which_2021, hu_distinct_2016, bago_situational_2022, nicole_global_2022, zickfeld_kama_2019, hu_data_2019, ijzerman_human_2018, chuan-peng_seeking_2020, dorison_covid-19_2022, liu_effectiveness_2024, li_extended_2025, sun_dataset_2023, duan_assessing_2024, liu_multiverse_2025]
+  - name: "Methods & Modelling"
     color: '#5f8a3a'
-    papers: [placeholder2026mail, placeholder2025registration, placeholder2024polling, placeholder2022validated,
-             placeholder2020wait, placeholder2018reminders, placeholder2016local]
-  - name: Climate opinion
+    papers: [gamboa_obliviate_2022, liu_behavioral_2024, mou_chineseeeg_2024, zhu_effectiveness_2025, pan_dockerhddm_2025, buchanan_measuring_2025, karnani_high_2026, xia_how_2026, cai2020network, hu2015neuroimaging, wang2023bayesiananova, zheng2024sequential, hu2018bayesfactor, guo2024modelcomparison, liu2019mpt, pan2025neuralinference, chen2025decisionnetwork, wang2026ddm]
+  - name: "Mental Health"
     color: '#c2563f'
-    papers: [placeholder2026heat, placeholder2025carbon, placeholder2024weather, placeholder2023trust, placeholder2021local,
-             placeholder2019measuring]
-
-# Links come from the words papers share. Fix them by hand where the words mislead (all optional).
-#
-# cut: links to leave out, because two papers share words but not a topic
-cut:
-  - [placeholder2018reminders, placeholder2021local]      # both say "local", nothing more
-
-# add: links to add, because two papers belong together though their words differ: [paper, paper, why]
-add:
-  - [placeholder2017panel, placeholder2022validated, measuring turnout in surveys]
-
-# ignore_words: words so common in your field that they say nothing about topic
-ignore_words: [survey, surveys, respondents, effects, people]
+    papers: [geng_promoting_2022, an_symptom_2021, an_changes_2021, chen_evaluation_2023, chen_sampling_2023, rong_consistent_2024, andres_replication_2024, liu_dataset_2024, li_implementation_2025, andres_ventral_2026]
+  - name: "Metascience & Open Science"
+    color: '#5a5ea8'
+    papers: [lyu_beyond_2020, jin_chinese_2023, botvinik-nezer_variability_2020, xu_evaluating_2022, liu_standardized_2021, buchanan_psychological_2023, chen_engaging_2023, ghai_big-team_2024, singh_unified_2024, levitis_centering_2021, liu_sample_2024, bannier_open_2021, ghai_manifesto_2025, chuan-peng_open_2025, yue_profiling_2026, lyu_p-value_2018, wang2021nonsignificant, zhao2024preregistration, wang2019effectci, hu2016reproducibility, zhu2026reliability, wei2025openscience]
